@@ -1,0 +1,11 @@
+{
+  "branch": "r2-codex",
+  "tool": "Codex",
+  "coordinator_model": "GPT-6 (exact variant unknown)",
+  "subagent_model": "GPT-6 (exact variant unknown)",
+  "subagents_used": true,
+  "started_utc": "2026-12-10T22:22:52Z",
+  "finished_utc": "2026-12-10T22:28:42Z",
+  "regraded": [],
+  "notes": "The start time is approximate, using the timestamp of the temporary checkout. The supplied checkout had read-only Git metadata. A separate local checkout at the same round2 commit held the grading branch. Each of the three pairs was graded by a separate fresh-context subagent."
+}
