@@ -6,7 +6,8 @@ The guess came from the first ten questions: on the two that the benchmark label
 conceptual_breadth High, EBD scored higher than the baseline more often than on the others.
 Round 5 tests it on new questions. The questions (draw_round5.py), the settings (those of
 round 4) and the two claims below were fixed before any report of this round was graded, and
-this script was written before the grades existed.
+this script was written before the grades existed. One thing was changed during grading; see
+"Changed during grading" below.
 
 Claim 1. On the broad questions EBD scores higher than the baseline. Confirmed if the 95%
          interval of the mean difference over the broad pairs, resampling questions, lies
@@ -27,6 +28,13 @@ Astra grade every pair; Neon grades the pairs in the order of their ids (a rando
 as its quota reaches; a pair's score is the mean of the judges that graded both of its reports
 in full. If Neon does not reach every pair, the claims are also shown for the pairs all three
 judges graded and for all pairs with the two complete judges.
+
+Changed during grading (2026-12-12). When Fable 5.2 and Astra had graded all 32 pairs and Neon
+the first 16, the judging became two-stage: Fable 5.2 and Astra grade first, and Neon is asked
+for the rest only if their mean confirms the guess. It did not, so Neon stopped at 16 pairs.
+Every score and both claims therefore use the mean of Fable 5.2 and Astra. The change was made
+after an interim look at the scores, so the script also prints the claims by the rule above
+(each pair scored by the judges that graded it) and for the 16 pairs Neon graded.
 
 Scores are written as percentages and differences in percentage points. The score formula,
 the bootstrap, the sign test and the agreement measures are those of round 1
@@ -49,6 +57,7 @@ sys.path.insert(0, str(ROOT / "analysis"))
 from analyze import AXES, MODEL_LABEL, SEED, bootstrap_ci, kappa, krippendorff_interval, pearson, sign_test, weighted  # noqa: E402
 
 JUDGES = [("Fable 5.2", "r5-claude-code"), ("Astra", "r5-codex"), ("Neon", "r5-antigravity")]
+PRIMARY = ["Fable 5.2", "Astra"]  # the judges of the first stage; their mean is the score used throughout
 MODELS = ["haiku", "luna"]
 GROUPS = ["broad", "comparison"]
 GROUP_LABEL = {"broad": "Broad (breadth High)", "comparison": "Comparison (breadth Simple)"}
@@ -138,7 +147,7 @@ def verdict_text(interval):
     return "not confirmed", "the interval includes zero"
 
 
-def LIMITS(meta, n_pairs, neon_pairs, all_pairs):
+def LIMITS(meta, n_pairs, neon_pairs, all_pairs, preset_same):
     """The limits section; the judges' own notes come from their _meta.json files."""
     regraded = {d: len(m.get("regraded") or []) for d, m in meta.items()}
     return [
@@ -156,14 +165,16 @@ def LIMITS(meta, n_pairs, neon_pairs, all_pairs):
         "says what happens at other settings or on other models.",
         "The judges graded correctness only against the rubric and the report itself and did not open links.",
         f"Judge models: the Claude coordinator and its subagents ran on Fable 5.2 ({regraded['r5-claude-code']} gradings graded "
-        f"again). Codex was started with `gpt-6.2-astra` and reported \"{meta['r5-codex']['coordinator_model']}\" "
-        f"({regraded['r5-codex']} graded again). Antigravity ran with Gemini 4 Neon (High) ({regraded['r5-antigravity']} graded "
-        "again), in more than one session because of its usage limits.",
+        f"again). Codex was started with `gpt-6.2-astra` at reasoning effort high and reported \"{meta['r5-codex']['coordinator_model']}\" "
+        f"({regraded['r5-codex']} graded again); its sandbox refused git, so the session that started it committed its files "
+        f"unchanged. Antigravity ran one session with Gemini 4 Neon (High) and graded {neon_pairs} pairs; it writes its "
+        "`_meta.json` after its last pair, so there is none, and its log notes one grading graded again.",
         "The Claude coordinator was the session that prepared the round and knew the key. Its subagents received only the "
         "rules, the pair id and the file paths, as the task file prescribes.",
     ] + ([] if neon_pairs == all_pairs else [
-        f"Neon graded {neon_pairs} of the {all_pairs} pairs: Antigravity's weekly quota ran out, and the grades were due before "
-        "it is renewed. The other pairs carry the mean of two judges instead of three (rule fixed before grading)."])
+        f"Two judges carry the claims instead of three. Neon graded {neon_pairs} of the {all_pairs} pairs and stopped when the "
+        "judging became two-stage; that change was made after an interim look at the scores. By the rule fixed before grading "
+        f"the two claims get {'the same verdicts' if preset_same else 'different verdicts'} (section 1)."])
 
 
 def main():
@@ -210,10 +221,10 @@ def main():
         return weighted([rubrics[q][i] for i in sub], [grades[label][(rid, i)] for i in sub]) if sub else None
 
     def coverage(rid):
-        """Share of the positively weighted criteria found at least partly met, averaged over the judges."""
+        """Share of the positively weighted criteria found at least partly met, averaged over the two judges of the first stage."""
         q = by_id[rid]["rubric_id"]
         pos = [i for i in sorted(rubrics[q]) if rubrics[q][i]["weight"] > 0]
-        return statistics.mean(sum(grades[label][(rid, i)] >= 0.5 for i in pos) / len(pos) for label in judges_of(rid))
+        return statistics.mean(sum(grades[label][(rid, i)] >= 0.5 for i in pos) / len(pos) for label in PRIMARY)
 
     cell = {(r["rubric_id"], r["model"], r["pipeline"]): r["report_id"] for r in runs}
     assert len(cell) == 64
@@ -229,14 +240,15 @@ def main():
                 row[f"ebd_{label}"], row[f"base_{label}"] = (total(label, e), total(label, b)) if label in js else (None, None)
                 row[f"diff_{label}"] = row[f"ebd_{label}"] - row[f"base_{label}"] if label in js else None
             row["judges"] = len(js)
-            row["ebd_mean"] = statistics.mean(row[f"ebd_{label}"] for label in js)
-            row["base_mean"] = statistics.mean(row[f"base_{label}"] for label in js)
+            # The score used throughout: the mean of the two judges of the first stage.
+            row["ebd_mean"] = statistics.mean(row[f"ebd_{label}"] for label in PRIMARY)
+            row["base_mean"] = statistics.mean(row[f"base_{label}"] for label in PRIMARY)
             row["diff_mean"] = row["ebd_mean"] - row["base_mean"]
-            # The same pairs with the two judges that graded everything, for the case that Neon did not finish.
-            row["ebd_two"] = statistics.mean(row[f"ebd_{label}"] for label in labels[:2])
-            row["base_two"] = statistics.mean(row[f"base_{label}"] for label in labels[:2])
-            row["diff_two"] = row["ebd_two"] - row["base_two"]
-            row["judges_ebd_higher"] = sum(row[f"diff_{label}"] > 0 for label in js)
+            # The rule fixed before grading: the mean of the judges that graded the pair.
+            row["ebd_graded"] = statistics.mean(row[f"ebd_{label}"] for label in js)
+            row["base_graded"] = statistics.mean(row[f"base_{label}"] for label in js)
+            row["diff_graded"] = row["ebd_graded"] - row["base_graded"]
+            row["judges_ebd_higher"] = sum(row[f"diff_{label}"] > 0 for label in PRIMARY)
             row["ebd_coverage"], row["base_coverage"] = coverage(e), coverage(b)
             row["diff_coverage"] = row["ebd_coverage"] - row["base_coverage"]
             row["word_diff"] = int(by_id[e]["report_words"]) - int(by_id[b]["report_words"])
@@ -246,7 +258,7 @@ def main():
             row["ebd_goals"], row["ebd_necessary_goals"] = int(by_id[e]["ebd_goals"]), int(by_id[e]["ebd_necessary_goals"])
             row["ebd_declined"] = by_id[e]["ebd_stop_kind"] == "out_of_scope"
             for a in AXES:
-                ds = [axis(label, e, a) - axis(label, b, a) for label in js if axis(label, e, a) is not None]
+                ds = [axis(label, e, a) - axis(label, b, a) for label in PRIMARY if axis(label, e, a) is not None]
                 row[f"axis_{a}"] = statistics.mean(ds) if ds else None
             pairs.append(row)
     by = {(r["rubric_id"], r["model"]): r for r in pairs}
@@ -273,8 +285,8 @@ def main():
     md = ["# Round 5: does EBD do better on broad questions?", "",
           "Generated by `analysis/round5/analyze_round5.py`. Scores are the share of a rubric's weighted requirements that a "
           "report meets, written as percentages; differences are EBD minus baseline on the same question and model, in "
-          "percentage points. Every score is the mean of the same three judges (Fable 5.2, Astra, Neon). The earlier rounds' "
-          "files write the same scores on a scale from 0 to 1.", "",
+          "percentage points. Every score is the mean of two judges, Fable 5.2 and Astra, unless a row says otherwise. The "
+          "earlier rounds' files write the same scores on a scale from 0 to 1.", "",
           "**The guess.** Over the first ten questions EBD and the baseline came out level. On the two of them that the "
           "benchmark labels `conceptual_breadth: High` (Q3, Q4), EBD scored higher more often than on the others. The guess "
           "is that EBD, which splits a question into goals, does better on broad questions.", "",
@@ -282,18 +294,22 @@ def main():
           "group) and seven labelled Simple from the same domains (the comparison group; `draw_round5.py` holds the rule, "
           "seed 691). Both pipelines ran once per question on Haiku 5.5 and GPT-6 Luna with the settings of round 4 "
           "(researcher ceiling 20, baseline per-round limit 10, commit 92f037b). The 64 reports were graded blind in 32 pairs "
-          "by the same three judges under the unchanged rules; the judges were not told that there are two groups. EBD's "
+          "under the unchanged rules; the judges were not told that there are two groups. EBD's "
           "report is report_1 in exactly half of the pairs (16 of 32, 8 of 16 per model, 9 of 18 broad, 7 of 14 comparison), "
           "because the earlier rounds showed that the second report of a pair scores higher.", "",
           "**The two claims, fixed before grading.** (1) On the broad questions EBD scores higher than the baseline: confirmed "
           "if the 95% interval of the mean difference, resampling questions, lies above zero. (2) EBD's advantage is larger on "
           "the broad questions than on the comparison questions: confirmed if the 95% interval of the difference between the "
           "two groups' mean differences lies above zero. Anything else is reported as not confirmed.", ""]
+    neon_n = len(graded[labels[2]])
     if not neon_all:
-        md += [f"**One judge did not finish.** Neon graded {len(graded[labels[2]])} of the 32 pairs, in the order of the pair ids, "
-               "which is random: Antigravity's weekly quota ran out and the grades were due before it is renewed. By the rule fixed "
-               "before grading, a pair's score is the mean of the judges that graded it; section 1 also shows the pairs all three "
-               "judges graded and all pairs with Fable 5.2 and Astra alone.", ""]
+        md += ["**The judges, and a change made during grading.** The plan fixed before grading had the three judges of the earlier "
+               "rounds (Fable 5.2, Astra, Neon) and a rule for the case that Neon's quota ran out: a pair's score is the mean of the "
+               f"judges that graded it. On 2026-12-12, when Fable 5.2 and Astra had graded all 32 pairs and Neon the first {neon_n} "
+               "(pair ids are in random order), the judging became two-stage: Fable 5.2 and Astra grade first, and Neon is asked for "
+               f"the rest only if their mean confirms the guess. It does not (section 1), so Neon stopped at {neon_n} pairs. The "
+               "change was made after an interim look at these scores. Section 1 therefore also gives the claims by the rule fixed "
+               f"before grading and for the {neon_n} pairs Neon graded.", ""]
     md += [f"- {n}" for n in RUN_NOTES] + ([""] if RUN_NOTES else [])
 
     # 1. The two claims.
@@ -334,24 +350,31 @@ def main():
         without["contrast"] = {"contrast": c, "interval": list(contrast_ci(kept, "diff_mean"))}
         md += [f"| Broad minus comparison | | | | {pt(c)} | {ci(without['contrast']['interval'])} | |", ""]
 
-    robustness = {}
-    if not neon_all:
+    robustness, preset_same = {}, True
+    if neon_n:
         three = [r for r in pairs if r["judges"] == len(labels)]
-        md += ["### The same with only the pairs all three judges graded, and with only the two complete judges", "",
-               "| Pairs used | Judges | Group | Pairs | Difference (points) | 95% interval, resampling questions | EBD higher / lower |", "|---|---|---|---|---|---|---|"]
-        for name, rows, key in (("graded by all three", three, "mean"), ("all", pairs, "two")):
+        preset = "all 32, each pair scored by the judges that graded it (the rule fixed before grading)"
+        variants = [(preset, pairs, "graded")]
+        if not neon_all:
+            variants += [(f"the {neon_n} pairs Neon graded, three judges", three, "graded"),
+                         (f"the same {neon_n} pairs, Fable 5.2 and Astra", three, "mean")]
+        md += ["### By the rule fixed before grading, and on the pairs Neon graded", "",
+               "| Pairs and judges | Group | Pairs | Difference (points) | 95% interval, resampling questions | EBD higher / lower |", "|---|---|---|---|---|---|"]
+        for name, rows, key in variants:
             for g in GROUPS:
                 sub = [r for r in rows if r["group"] == g]
                 if not sub:
                     continue
-                s = summarize(sub, key)
-                robustness[f"{name} | {g}"] = {"n": s["n"], "diff": s["diff"], "ci_q": list(s["ci_q"]), "hi": s["hi"], "lo": s["lo"]}
-                md.append(f"| {name} | {'three' if key == 'mean' else 'Fable 5.2 and Astra'} | {GROUP_LABEL[g]} | {s['n']} | {pt(s['diff'])} | {ci(s['ci_q'])} | {s['hi']} / {s['lo']} |")
+                st = summarize(sub, key)
+                robustness[f"{name} | {g}"] = {"n": st["n"], "diff": st["diff"], "ci_q": list(st["ci_q"]), "hi": st["hi"], "lo": st["lo"]}
+                md.append(f"| {name} | {GROUP_LABEL[g]} | {st['n']} | {pt(st['diff'])} | {ci(st['ci_q'])} | {st['hi']} / {st['lo']} |")
             if all(any(r["group"] == g for r in rows) for g in GROUPS):
                 c = statistics.mean(r[f"diff_{key}"] for r in rows if r["group"] == "broad") - statistics.mean(r[f"diff_{key}"] for r in rows if r["group"] == "comparison")
                 robustness[f"{name} | contrast"] = {"contrast": c, "interval": list(contrast_ci(rows, f"diff_{key}"))}
-                md.append(f"| {name} | {'three' if key == 'mean' else 'Fable 5.2 and Astra'} | Broad minus comparison | | {pt(c)} | {ci(robustness[f'{name} | contrast']['interval'])} | |")
-        md.append("")
+                md.append(f"| {name} | Broad minus comparison | | {pt(c)} | {ci(robustness[f'{name} | contrast']['interval'])} | |")
+        p1, p2 = verdict_text(robustness[f"{preset} | broad"]["ci_q"])[0], verdict_text(robustness[f"{preset} | contrast"]["interval"])[0]
+        preset_same = (p1, p2) == (v1, v2)
+        md += ["", f"By the rule fixed before grading, claim 1 is {p1} and claim 2 is {p2}.", ""]
 
     # 2. By question.
     md += ["## 2. EBD − baseline by question and model (points)", "",
@@ -361,9 +384,9 @@ def main():
         for q in QS:
             if questions[q]["group"] == g:
                 md.append(f"| {q} | {g} | {questions[q]['domain']} | {questions[q]['logical_nesting']} | {questions[q]['exploration']} | "
-                          + " | ".join(f"{pt(by[(q, m)]['diff_mean'])} ({by[(q, m)]['judges_ebd_higher']}/{by[(q, m)]['judges']})" for m in MODELS)
+                          + " | ".join(f"{pt(by[(q, m)]['diff_mean'])} ({by[(q, m)]['judges_ebd_higher']}/{len(PRIMARY)})" for m in MODELS)
                           + f" | {pt(q_mean[q])} |")
-    md += ["", "In parentheses: how many of the judges that graded the pair scored EBD higher. Scores of every report and judge are in `out/report_scores.csv`.", ""]
+    md += ["", "In parentheses: how many of the two judges scored EBD higher. Scores of every report and judge are in `out/report_scores.csv`.", ""]
     q_sign = {}
     for g in GROUPS:
         qs = [q for q in QS if questions[q]["group"] == g]
@@ -421,7 +444,7 @@ def main():
                       f"{avg(rs, 'rounds'):.1f} | {goals} | {avg(rs, 'searches'):.1f} | {avg(rs, 'report_words'):.0f} | {avg(rs, 'cost_usd'):.3f} | {avg(rs, 'duration_s'):.0f} |")
     md += ["", "### Coverage", "",
            "Coverage is the share of a rubric's positively weighted criteria that a judge found at least partly met (0.5 or 1), "
-           "averaged over the three judges. It counts criteria, not weights.", "",
+           "averaged over Fable 5.2 and Astra. It counts criteria, not weights.", "",
            "| Group | Pairs | EBD | Baseline | Difference (points) | 95% interval, resampling questions | EBD higher / lower |", "|---|---|---|---|---|---|---|"]
     cover = {}
     for g in GROUPS:
@@ -469,7 +492,7 @@ def main():
     # 6. Breadth over all questions run with these settings.
     r4 = [r for r in read_csv(ROOT / "analysis" / "round4" / "out" / "pair_matrix.csv") if r["model"] in MODELS]
     assert len(r4) == 20 and all(r["ceiling"] == "20" for r in r4)
-    pooled = [(BREADTH_FIRST_TEN[r["rubric_id"]], 4, r["rubric_id"], float(r["diff_mean"])) for r in r4] + \
+    pooled = [(BREADTH_FIRST_TEN[r["rubric_id"]], 4, r["rubric_id"], statistics.mean(float(r[f"diff_{label}"]) for label in PRIMARY)) for r in r4] + \
              [(questions[r["rubric_id"]]["conceptual_breadth"], 5, r["rubric_id"], r["diff_mean"]) for r in pairs]
     md += ["## 6. Breadth over all 26 questions run with these settings (rounds 4 and 5, Haiku and Luna)", "",
            "| Breadth label | Questions in round 4 | Questions in round 5 | Pairs | Difference (points) | EBD higher / lower |", "|---|---|---|---|---|---|"]
@@ -481,7 +504,8 @@ def main():
         by_breadth[level] = [len(q4), len(q5), len(d), statistics.mean(d), sum(x > 0 for x in d), sum(x < 0 for x in d)]
         md.append(f"| {level} | {', '.join(q4) if q4 else '–'} | {len(q5)} | {len(d)} | {pt(statistics.mean(d))} | {sum(x > 0 for x in d)} / {sum(x < 0 for x in d)} |")
     md += ["", "This table is a description, not a test: Q3 and Q4 are the questions that gave rise to the guess, the two rounds were "
-           "graded in separate sessions, and EBD's place in the pair was balanced only in round 5.", ""]
+           "graded in separate sessions, and EBD's place in the pair was balanced only in round 5. Both rounds are scored here with "
+           "Fable 5.2 and Astra, so the round 4 figures differ a little from that round's own tables, which use three judges.", ""]
 
     # 7. Axes.
     md += ["## 7. EBD − baseline by rubric axis (points; averaged over pairs where the axis exists)", "",
@@ -529,7 +553,7 @@ def main():
     for key in labels + ["mean"]:
         d = [(1 if r["ebd_position"] == 2 else -1) * r[f"diff_{key}"] for r in pairs if r[f"diff_{key}"] is not None]
         place[key] = [len(d), statistics.mean(d), list(bootstrap_ci(d))]
-        md.append(f"| {'Mean of the judges' if key == 'mean' else key} | {len(d)} | {pt(statistics.mean(d))} | {ci(bootstrap_ci(d))} | {sum(x > 0 for x in d)} / {sum(x < 0 for x in d)} |")
+        md.append(f"| {'Mean of Fable 5.2 and Astra' if key == 'mean' else key} | {len(d)} | {pt(statistics.mean(d))} | {ci(bootstrap_ci(d))} | {sum(x > 0 for x in d)} / {sum(x < 0 for x in d)} |")
     md += ["", "| Group | EBD is report_1: pairs | Difference (points) | EBD is report_2: pairs | Difference (points) |", "|---|---|---|---|---|"]
     by_position = {}
     for g in GROUPS:
@@ -545,10 +569,10 @@ def main():
     md.append("")
 
     # 10. Criteria behind the largest differences.
-    verdict = lambda rid, i: statistics.mean(grades[label][(rid, i)] for label in judges_of(rid))
+    verdict = lambda rid, i: statistics.mean(grades[label][(rid, i)] for label in PRIMARY)
     md += ["## 10. Criteria behind the largest differences", "",
-           "The pairs whose difference is at least 10 points in size, and in them the criteria on which the mean verdict of the "
-           "judges differs by 0.5 or more between the two reports.", "",
+           "The pairs whose difference is at least 10 points in size, and in them the criteria on which the mean verdict of "
+           "Fable 5.2 and Astra differs by 0.5 or more between the two reports.", "",
            "| Question | Group | Model | EBD − baseline (points) | # | Weight | Criterion | Baseline | EBD |", "|---|---|---|---|---|---|---|---|---|"]
     crit_rows = []
     for r in pairs:
@@ -563,7 +587,7 @@ def main():
     md.append("")
 
     # 11. Limits.
-    md += ["## 11. Read with these limits", ""] + [f"- {x}" for x in LIMITS(meta, summary["broad"]["n"], len(graded[labels[2]]), len(pair_ids))] + [""]
+    md += ["## 11. Read with these limits", ""] + [f"- {x}" for x in LIMITS(meta, summary["broad"]["n"], neon_n, len(pair_ids), preset_same)] + [""]
     (HERE / "results.md").write_text("\n".join(md), encoding="utf-8", newline="\n")
 
     def plain(s):
@@ -571,7 +595,7 @@ def main():
 
     json.dump({"claims": {"claim_1": {"verdict": v1, "diff": summary["broad"]["diff"], "interval": list(summary["broad"]["ci_q"])},
                           "claim_2": {"verdict": v2, "contrast": contrast, "interval": list(contrast_interval)}},
-               "pairs_graded": {label: len(graded[label]) for label in labels}, "robustness_if_a_judge_did_not_finish": robustness,
+               "pairs_graded": {label: len(graded[label]) for label in labels}, "judges_of_the_claims": PRIMARY, "by_the_rule_fixed_before_grading_and_on_neon_pairs": robustness,
                "without_pairs_where_ebd_declined": without,
                "summary": {g: plain(s) for g, s in summary.items()}, "question_mean": q_mean, "questions_higher_lower": q_sign,
                "per_model": per_model, "per_judge": {k: plain(s) for k, s in per_judge.items()}, "judge_contrast": judge_contrast,
