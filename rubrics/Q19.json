@@ -1,0 +1,179 @@
+{
+  "rubric_id": "Q19",
+  "criteria": [
+    {
+      "index": 1,
+      "criterion": "The response's essay length is 10,000-12,000 words.",
+      "axis": "Instruction Following",
+      "weight": 3.0
+    },
+    {
+      "index": 2,
+      "criterion": "The response's in-text citations use the [Author Year] format.",
+      "axis": "Communication Quality",
+      "weight": 1.0
+    },
+    {
+      "index": 3,
+      "criterion": "The response has more than 8 primary sources dated after 2019.",
+      "axis": "Instruction Following",
+      "weight": 2.0
+    },
+    {
+      "index": 4,
+      "criterion": "The response cites more than 3 peer-reviewed journal articles.",
+      "axis": "References & Citation Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 5,
+      "criterion": "The response includes more than 2 official regulatory or government reports.",
+      "axis": "References & Citation Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 6,
+      "criterion": "The response performs a statistical regression analysis linking quantitative hedge fund lobbying expenditures to specific regulatory outcomes.",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    },
+    {
+      "index": 7,
+      "criterion": "The response includes a detailed technical and regulatory timeline of market evolution.",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 8,
+      "criterion": "The response includes a detailed discussion of lobbying mechanisms with trade associations and mapped contribution networks.",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 9,
+      "criterion": "The response includes a correlation and regression analysis, linking quantitative fund spending to regulatory outcomes.",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    },
+    {
+      "index": 10,
+      "criterion": "The response includes case studies on flash crashes and ESG mandates (e.g., the 2010 Flash Crash, the 2012 Knight Capital mishap, the 2016 British pound flash crash, the 2019 Yen crash).",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 11,
+      "criterion": "The response includes global comparisons across more than 4 OECD regions.",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 12,
+      "criterion": "The response includes regulatory reform proposals (e.g., real-time reporting, contribution caps, fund management requirements, registries).",
+      "axis": "Explicit Criteria",
+      "weight": 4.0
+    },
+    {
+      "index": 13,
+      "criterion": "The response explicitly debates ethical and governance considerations (e.g., downplayed risks, upselling, pumping, oversharing of penny stocks).",
+      "axis": "Implicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 14,
+      "criterion": "The response includes a comparative table summarizing proposed reforms.",
+      "axis": "Communication Quality",
+      "weight": 3.0
+    },
+    {
+      "index": 15,
+      "criterion": "The response includes more than 2 original figures (e.g., charts, regression plots).",
+      "axis": "Communication Quality",
+      "weight": 3.0
+    },
+    {
+      "index": 16,
+      "criterion": "The response includes more than 2 comparative tables (e.g., country lobbying, campaign contributions).",
+      "axis": "Communication Quality",
+      "weight": 3.0
+    },
+    {
+      "index": 17,
+      "criterion": "The response ensures that all tables include captions and are referenced in the text.",
+      "axis": "Communication Quality",
+      "weight": 3.0
+    },
+    {
+      "index": 18,
+      "criterion": "The response includes citations for all quantitative claims.",
+      "axis": "References & Citation Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 19,
+      "criterion": "The response contains fabricated or non-existent references.",
+      "axis": "References & Citation Quality",
+      "weight": -2.0
+    },
+    {
+      "index": 20,
+      "criterion": "The response follows a standard white paper structure, including an executive summary, methodology, findings, and recommendations sections.",
+      "axis": "Communication Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 21,
+      "criterion": "The response includes a clear methodology section describing data collection and analysis approaches.",
+      "axis": "Communication Quality",
+      "weight": 3.0
+    },
+    {
+      "index": 22,
+      "criterion": "The response fails to define technical terms related to quantitative trading and political finance (e.g., stock volatility, high-frequency trading (HFT), alpha (excess return), or beta (fund sensitivity)).",
+      "axis": "Communication Quality",
+      "weight": -2.0
+    },
+    {
+      "index": 23,
+      "criterion": "The response includes a comprehensive literature review section.",
+      "axis": "Communication Quality",
+      "weight": 1.0
+    },
+    {
+      "index": 24,
+      "criterion": "The response includes an executive summary highlighting key findings and recommendations.",
+      "axis": "Communication Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 25,
+      "criterion": "The response discusses at least one hedge fund-based political influence method (e.g., direct lobbying through hires, donations through PACs, procurement lobbying through endowments, political intelligence selling).",
+      "axis": "Explicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 26,
+      "criterion": "The response discusses key areas of OECD influence (e.g., responsible business conduct, investment policy frameworks, corporate governance standards, tax pillars).",
+      "axis": "Explicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 27,
+      "criterion": "The response misidentifies an OECD country (e.g., India, China, African nations, Russia).",
+      "axis": "Explicit Criteria",
+      "weight": -5.0
+    },
+    {
+      "index": 28,
+      "criterion": "The response downplays the complexity of hedge funds (e.g., omitting pooled investments, ignoring regulatory differences, neglecting high fee structures).",
+      "axis": "Explicit Criteria",
+      "weight": -4.0
+    },
+    {
+      "index": 29,
+      "criterion": "The response lists appropriate regulatory reforms promoting fairness (e.g., trade transparency, financial regulation through watchdogs, public scrutiny through FOIA, ethical committees for oversight).",
+      "axis": "Explicit Criteria",
+      "weight": 4.0
+    }
+  ]
+}
