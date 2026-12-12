@@ -1,0 +1,11 @@
+{
+  "branch": "r6-claude-code",
+  "tool": "Claude Code",
+  "coordinator_model": "Claude Fable 5.2 (claude-fable-5-2)",
+  "subagent_model": "Claude Fable 5.2 (claude-fable-5-2), as each of the 16 subagents reported",
+  "subagents_used": true,
+  "started_utc": "2026-12-12T22:58:03Z",
+  "finished_utc": "2026-12-12T23:19:29Z",
+  "regraded": [],
+  "notes": "One session. Each of the 16 pairs went to a new subagent with an empty context whose prompt held the full text of RULES.md, the pair id and the paths of the rubric, the two reports and the output file; all 16 ran at the same time. The coordinator was the session that prepared this round and knew which run produced which report; it graded nothing and changed no verdict. Validation passed on the first run with 0 errors; the 7 warnings on grade lines are verdicts on negative criteria that rest on something being absent and carry no quote. Things a reader should know: (1) for the two criteria that set a word count, the subagents measured length instead of judging it purely by reading (P09 criterion 1 with a word count of each file, P11 criterion 12 with a count made while reading); in P11 one report was close to its threshold (about 1,820 words against a limit of 2,000, citations left out). (2) Most subagents ran a format check on their own output file (JSON validity, exact quotes); none used it to choose a verdict. (3) In P04 (Q14) and P11 (Q22) one report of the pair is a single paragraph that declines the request; the subagents graded it against the rubric like any other report. (4) Readings a second grader might not share, as the subagents reported them: Q24 #6 (the abbreviation TCO alone counted as the term), Q12 #15 (\"every claim\" applied as a threshold), Q13 #15 (a TSA emergency amendment not counted as one of the listed standards), Q20 #9 (studies linked through PubMed Central counted as a reputable medical organization's study), Q20 #6 (a garbled criterion, graded Not Satisfied), Q16 #11 (Rawls's just savings principle counted as Rawlsian theory), Q18 #7 (a full case citation counted as title, author and year)."
+}

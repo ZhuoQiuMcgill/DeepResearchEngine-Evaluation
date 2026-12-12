@@ -1,0 +1,19 @@
+{
+  "branch": "r6-codex",
+  "tool": "Codex",
+  "coordinator_model": "GPT-6",
+  "subagent_model": "GPT-6",
+  "subagents_used": true,
+  "started_utc": "2026-12-12T22:58:00Z",
+  "finished_utc": "2026-12-12T23:21:50Z",
+  "regraded": [
+    "P03 report R90719c04 criterion 13",
+    "P12 report R6c14c3ef criterion 7",
+    "P12 report R6c14c3ef criterion 14",
+    "P12 report R6c14c3ef criterion 28",
+    "P12 report Rabcbd420 criterion 14",
+    "P13 report R1a2c5ca8 criterion 18",
+    "P13 report R781581e6 criterion 18"
+  ],
+  "notes": "Single session. Start time is approximate to the minute. The environment blocked both Python launchers and the approval requests failed. The finish time records the independent format and quote check against the rules in tools/validate.py. It covered 874 judgments across 16 pairs and found zero errors and eight warnings. The warnings concern empty evidence quote lists. Three fresh subagents regraded seven rows with incomplete Markdown links in their evidence quotes."
+}
