@@ -1,0 +1,22 @@
+{
+  "branch": "r4-antigravity",
+  "tool": "Antigravity",
+  "coordinator_model": "Gemini 4 Neon (High)",
+  "subagent_model": "Gemini 4 Neon (High)",
+  "subagents_used": true,
+  "started_utc": "2026-12-12T03:45:08Z",
+  "finished_utc": "2026-12-12T11:37:04Z",
+  "regraded": [
+    "P04 report R11c71b0e criterion 10",
+    "P08 report R815611b8 criterion 17",
+    "P12 report R7df988ac criterion 3",
+    "P20 report Rf62e35cb criterion 9",
+    "P20 report Rdb26080f criterion 9",
+    "P23 report R35d57c0e criterion 8",
+    "P23 report R35d57c0e criterion 12",
+    "P24 report Rcf073f81 criterion 11",
+    "P29 report Ra187b6c0 criterion 14",
+    "P29 report R76424ee8 criterion 14"
+  ],
+  "notes": "Graded across 3 sessions of Antigravity CLI on branch r4-antigravity: Session 1 (P01-P07, 2026-12-12T03:45:08Z to 2026-12-12T03:58:23Z; regraded P04 R11c71b0e C10); Session 2 (P08-P24, 2026-12-12T06:21:23Z to 2026-12-12T06:49:08Z; regraded P08 R815611b8 C17, P12 R7df988ac C3, P20 Rf62e35cb C9, P20 Rdb26080f C9, P23 R35d57c0e C8 & C12, P24 Rcf073f81 C11); Session 3 (P25-P30, 2026-12-12T11:20:58Z to 2026-12-12T11:37:04Z; regraded P29 Ra187b6c0 C14 and P29 R76424ee8 C14 for quote-matching errors). All subagents ran with model='inherit' (same model as coordinator; inside isolated contexts without model-selection metadata, Session 3 subagents self-reported Gemini 3.1 Pro / gemini-3.1-pro-preview)."
+}
