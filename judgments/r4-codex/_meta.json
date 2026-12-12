@@ -1,0 +1,16 @@
+{
+  "branch": "r4-codex",
+  "tool": "Codex",
+  "coordinator_model": "GPT-6 (exact version unknown)",
+  "subagent_model": "GPT-6 (exact version unknown)",
+  "subagents_used": true,
+  "started_utc": "2026-12-12T03:44:00Z",
+  "finished_utc": "2026-12-12T04:15:13Z",
+  "regraded": [
+    "P18 report Rc22d2b62 criterion 1",
+    "P29 report Ra187b6c0 criterion 9",
+    "P29 report R76424ee8 criterion 9",
+    "P29 report R76424ee8 criterion 15"
+  ],
+  "notes": "One session. Start time is approximate to the minute. All 30 pairs had separate fresh-context graders using the inherited model. P01 through P04 received inline prompts. The other graders read individual local prompt files containing the full grading rules and absolute paths. The first four graders identified GPT-6. The others reported the exact model as unknown. Two fresh graders regraded four report-criterion combinations after Markdown link labels failed quote validation."
+}
