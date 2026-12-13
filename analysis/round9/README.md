@@ -1,7 +1,36 @@
-# Round 9: EBD and the baseline on a weaker model
+# Round 9: EBD and the baseline on the previous Luna
 
-This folder is the record of the last test: what happens to EBD and to the baseline when the
-model is less capable? It is written for whoever changes EBD next. Start with `results.md`.
+This folder is the record of the last test. Its question was: what happens to EBD and to the
+baseline when the model is less capable? The model chosen for it, the previous Luna, turned
+out to score higher than the current one, so the round does not answer that question; it
+shows EBD and the baseline on one more model. It is written for whoever changes EBD next.
+Start with `results.md`.
+
+## Result in short
+
+Scores are percentages of a rubric's weighted requirements; differences are in points; every
+score is the mean of two judges (Fable 5.2, Astra); intervals are 95%.
+
+| | Difference | Interval | Higher / lower | Verdict |
+|---|---|---|---|---|
+| Premise: baseline on gpt-5.6-luna − baseline on gpt-6-luna | +8.8 | [+5.2, +12.5] | 15 / 1 | reversed: the older model scores higher |
+| Claim 1: EBD − baseline on gpt-5.6-luna (71.5% vs 68.8%) | +2.7 | [−0.6, +6.4] | 11 / 5 | not confirmed |
+| Round 8, same questions: EBD − baseline on gpt-6-luna | −0.1 | [−2.6, +2.6] | 7 / 9 | |
+| Claim 2: the margin on gpt-5.6-luna minus the margin on gpt-6-luna | +2.8 | [−0.2, +6.2] | 10 / 6 | not confirmed |
+
+- The previous Luna is not the weaker model here. Its baseline reports score 8.8 points above
+  gpt-6-luna's on the same sixteen questions, and each judge alone says so. It costs twice as
+  much per token and writes longer reports (about 700 words more), but across the questions
+  the extra length does not go with the extra score.
+- On it EBD is 2.7 points above the baseline, with an interval that includes zero. Astra alone
+  puts EBD ahead (+4.2, [+0.4, +8.3]); Fable alone does not (+1.2, [−3.9, +6.0]).
+- No sign that EBD helps more on the weaker model of the pair: the margin is −0.1 on
+  gpt-6-luna (the weaker one, as it turned out) and +2.7 on gpt-5.6-luna.
+- No EBD run declined. On gpt-5.6-luna EBD used fewer researchers than the baseline (5.2 vs
+  5.9) and cost the same (0.394 vs 0.397 USD per run).
+- By rubric axis (leads, not findings): EBD is ahead on Implicit Criteria (+9.1,
+  [+4.2, +14.3]) and behind on Communication Quality (−5.7, [−13.3, +2.5]), the same
+  directions as in round 8.
 
 ## What was compared
 
@@ -44,6 +73,7 @@ copy, git-ignored: `local/experiments/<experiment>/runs/<run_id>/`; both are col
 
 ## What this round cannot show
 
-- What a model several generations older does: one older model was tested, one version back.
+- What a less capable model does: the one older model tested, one version back, scored higher
+  than the current one.
 - Anything from a single pair: one run per cell.
 - Whether EBD could be tuned for a weaker model: nothing was changed for it.
