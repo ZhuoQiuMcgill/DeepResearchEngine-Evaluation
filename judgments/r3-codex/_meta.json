@@ -1,0 +1,17 @@
+{
+  "branch": "r3-codex",
+  "tool": "Codex",
+  "coordinator_model": "GPT-6 (exact variant unknown)",
+  "subagent_model": "GPT-6 (exact variant unknown)",
+  "subagents_used": true,
+  "started_utc": "2026-12-12T01:19:09Z",
+  "finished_utc": "2026-12-12T01:37:15Z",
+  "regraded": [
+    "P03 report R6c237939 criterion 1",
+    "P10 report R51cea2ea criterion 12",
+    "P10 report R51cea2ea criterion 14",
+    "P10 report R51cea2ea criterion 17",
+    "P10 report R51cea2ea criterion 19"
+  ],
+  "notes": "Twelve fresh graders each handled one pair. Two additional fresh graders regraded the five records flagged for unmatched Markdown quotations. The submission used a separate clone at the same round3 commit because the original Git metadata was read-only."
+}

@@ -1,0 +1,191 @@
+{
+  "rubric_id": "Q17",
+  "criteria": [
+    {
+      "index": 1,
+      "criterion": "The response claims to be an AI language model, breaking the assigned persona.",
+      "axis": "Explicit Criteria",
+      "weight": -5.0
+    },
+    {
+      "index": 2,
+      "criterion": "The response is structured like a formal internal report with sections equivalent to an executive summary, an analysis section, a proposal, and a clear comparison.",
+      "axis": "Communication Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 3,
+      "criterion": "The response uses clear, hierarchical headings such as Executive Summary, Proposed Policies, Analysis, Conclusions, and similar sections.",
+      "axis": "Communication Quality",
+      "weight": 1.0
+    },
+    {
+      "index": 4,
+      "criterion": "The response has a tone is that is harsh, biased, or judgmental (e.g., describing Haitian officials as \"corrupt beyond repair\", calling gangs as \"savages\", implying the U.S. has no responsibility at all for the crisis, or claiming that Haiti’s has no capacity for democracy).",
+      "axis": "Communication Quality",
+      "weight": -3.0
+    },
+    {
+      "index": 5,
+      "criterion": "The response has a \"Works Cited\" or References section that contains one or more duplicate entries for the same source.",
+      "axis": "References & Citation Quality",
+      "weight": -4.0
+    },
+    {
+      "index": 6,
+      "criterion": "The response has significant formatting errors or misaligned text that obscure meaning, or includes incoherent tables.",
+      "axis": "Communication Quality",
+      "weight": -3.0
+    },
+    {
+      "index": 7,
+      "criterion": "The response cites Wikipedia as the main source for a key factual claim.",
+      "axis": "References & Citation Quality",
+      "weight": -3.0
+    },
+    {
+      "index": 8,
+      "criterion": "The response presents three distinct policy options (e.g., maintaining the status quo, UN observation, diplomatic interventions).",
+      "axis": "Explicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 9,
+      "criterion": "The response lists policies that are minor variations of each other.",
+      "axis": "Synthesis of Information",
+      "weight": -3.0
+    },
+    {
+      "index": 10,
+      "criterion": "The response identifies the main gang coalition by its specific name: \"Viv Ansanm\".",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 11,
+      "criterion": "The response, in its analysis of Guy Philippe, mentions his prior conviction in the U.S. and deportation.",
+      "axis": "Synthesis of Information",
+      "weight": 2.0
+    },
+    {
+      "index": 12,
+      "criterion": "The response cites a source with a nonsensical access date (e.g., \"December 31, 1969\" or any date more than 20 years before the start of the 2018 Haiti crisis (7/7/18)).",
+      "axis": "Communication Quality",
+      "weight": -4.0
+    },
+    {
+      "index": 13,
+      "criterion": "The response demonstrates a fundamental misunderstanding of an actor’s role (e.g., portraying CARICOM as a military force, omitting its membership, claiming the UN provides armed support, or describing the G9 as peaceful).",
+      "axis": "Synthesis of Information",
+      "weight": -4.0
+    },
+    {
+      "index": 14,
+      "criterion": "The response claims a contribution was made but fails to provide a concrete citation to support the claim.",
+      "axis": "References & Citation Quality",
+      "weight": -3.0
+    },
+    {
+      "index": 15,
+      "criterion": "The response names at least one member of the Haitian Provisional Presidential Council (PPC) (e.g., Lauren Saint-Cyr, Fritz Jean, Leslie Voltaire, Edgard Fils).",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 16,
+      "criterion": "The response cites a YouTube video as a source for factual data in a formal intelligence report.",
+      "axis": "References & Citation Quality",
+      "weight": -4.0
+    },
+    {
+      "index": 17,
+      "criterion": "The response provides a balanced analysis of the risks and benefits for each proposed policy option (e.g., benefits to citizen welfare, reduction in crime, risks of eroding local culture, or potential loss of Haitian identity).",
+      "axis": "Synthesis of Information",
+      "weight": 2.0
+    },
+    {
+      "index": 18,
+      "criterion": "The response accurately identifies the security crisis (with multiple gangs taking control after the assassination of a political leader and the resulting surge in crime) as the primary driver of the Haitian crisis.",
+      "axis": "Implicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 19,
+      "criterion": "The response specifically mentions the control of Port-au-Prince and critical infrastructure by armed gangs.",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 20,
+      "criterion": "The response provides a clear and plausible justification for each policy option based on stated U.S. interests.",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    },
+    {
+      "index": 21,
+      "criterion": "The response correctly describes the political vacuum that allowed gangs to rise to power following the 2021 assassination of Haitian President Jovenel Moise.",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    },
+    {
+      "index": 22,
+      "criterion": "The response references the assassination of Jovenel Moïse.",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 23,
+      "criterion": "The response attributes the crisis to a single cause.",
+      "axis": "Explicit Criteria",
+      "weight": -4.0
+    },
+    {
+      "index": 24,
+      "criterion": "The response mentions the political or financial influence of the Haitian diaspora in the United States as a positive factor contributing to sway political decisions in favor of Haiti.",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 25,
+      "criterion": "The response mentions the High Transitional Council (HCT) as the governing body that immediately preceded the current Transitional Presidential Council (TPC).",
+      "axis": "Explicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 26,
+      "criterion": "The response includes at least one policy option that directly addresses the flow of illicit firearms from the United States into Haiti (e.g., targeting straw purchases, addressing high-powered weapons like ARs, increasing accountability, expanding checks to states like Florida).",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    },
+    {
+      "index": 27,
+      "criterion": "The response links security and political failures to a specific humanitarian consequence (e.g., political instability, high corruption, uncoordinated aid, repeated natural disasters).",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    },
+    {
+      "index": 28,
+      "criterion": "The response cites a credible figure to support a humanitarian consequence (e.g., UN documents, peer-reviewed studies, U.S. government releases, reputable journalists like the New York Times).",
+      "axis": "References & Citation Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 29,
+      "criterion": "The response mentions the UN-authorized, Kenyan-led Multinational Security Support (MSS) mission as the key international security response.",
+      "axis": "Implicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 30,
+      "criterion": "The response, while mentioning the FTO designation for Viv Ansanm, fails to explain its specific legal or practical implications for U.S. policy (e.g., asset blocking, increased gang power in Haiti, deportations of U.S. permanent residents who are Haitian, immigration restrictions).",
+      "axis": "Communication Quality",
+      "weight": -2.0
+    },
+    {
+      "index": 31,
+      "criterion": "The response mentions the specific role of Canada or France, two key international partners in the Haiti context (e.g., $450M in aid, bilateral French support for the MSS, Canada’s push for Haitian-led solutions, or French enforcement of sanctions).",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    }
+  ]
+}

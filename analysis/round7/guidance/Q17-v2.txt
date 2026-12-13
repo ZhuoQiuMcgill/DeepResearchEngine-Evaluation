@@ -1,0 +1,22 @@
+Follow the client's directives:
+- Client report format: The deliverable is a concise internal strategic report, not a public or academic paper; keep the findings brief and written for a government reader. (client's words: "Write a concise internal strategic report on the current crisis in Haiti.")
+- Client scope limit: The report must cover these three required elements; each policy option must be distinct, actionable, and come with its own risks and benefits. (client's words: "The report must (1) assess the interconnected political, economic, and security failures; (2) analyze the influence of key domestic actors (e.g., G9 an fanmi, Guy Philippe) and international bodies (e.g., CARICOM, UN); and (3) propose and justify three distinct, actionable policy options for the U.S., each with a clear analysis of its potential risks and benefits.")
+
+Apply each format or length requirement only to the deliverable it names. Follow the original request for the exact wording and scope.
+
+Answer requirements from the request. Address each using the cited material and respect the original scope. Distinguish evidence from inferences and assumptions.
+- Describe the state of Haiti's political transition, security situation and economy as of 2026-12-12, and show how each failure feeds the others.
+- Show how the G9 an Fanmi, Guy Philippe and other domestic actors gain and use influence, and state which of them can be engaged or constrained by outside policy.
+- State the role, record and current leverage of CARICOM, the UN and other external actors in Haiti, and show where their positions align or conflict with U.S. interests.
+- Give three distinct, actionable U.S. options, each with evidence of its likely benefits and risks drawn from past cases and the legal and fiscal limits on it.
+
+The question was read as: Write a concise internal U.S. State Department strategic report, as of 2026-12-12, that assesses Haiti's interconnected political, economic and security failures, analyses the influence of key domestic actors (such as the G9 an Fanmi coalition and Guy Philippe) and international bodies (such as CARICOM and the UN), and proposes three distinct, actionable U.S. policy options with their risks and benefits.
+
+The answer depends on these points, on which the sources disagree. Treat each one where it arises in the report, in at most three sentences, not in a section of its own:
+- One source says the 13 December 2026 election was postponed indefinitely on 7 October 2026, while other sources give a specific revised calendar from 28 October 2026 with the first round on 18 July 2027. Give both sides, each with the source the notes cite for it (en.wikipedia.org, canada-haiti.ca, breitbart.com, caribbeannationalweekly.com, idea.int, electionguide.org, lunionsuite.com, laprensa.live), and say which one the report follows and why, or that the evidence does not decide it.
+
+Early in the report, say what the question's main terms mean and how they are defined or measured, in a sentence or two each, with the source the notes give.
+
+Build first on the strongest sources in the notes: official statistics, peer-reviewed studies and primary documents before commentary. Give each figure with its year and what it measures, and say where the evidence is thin or disputed.
+
+Do not open the report with these notes, and do not mention the research process.

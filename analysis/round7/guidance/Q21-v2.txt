@@ -1,0 +1,28 @@
+Follow the client's directives:
+- Client scope limit: The answer covers two scenarios. (client's words: "Give your answer for 2 scenarios")
+- Client report format: The prediction for each society must be explained in detail. (client's words: "Explain your prediction in detail about these 2 societies.")
+
+Apply each format or length requirement only to the deliverable it names. Follow the original request for the exact wording and scope.
+
+Answer requirements from the request. Address each using the cited material and respect the original scope. Distinguish evidence from inferences and assumptions.
+- State whether employment and population are actually moving the way the question assumes, with figures, and whether automation is shown to cut total jobs or only change them.
+- Describe how income, work and government would function in this society, with the mechanism linking mass unemployment to how income is distributed and how power is held.
+- Describe how universal resources would be funded, allocated and governed, and how people would spend their time, with the mechanism linking funding to social stability.
+- State which scenario the evidence makes more stable and under which conditions, and name the assumptions each prediction depends on.
+
+The question was read as: How would two fully automated societies function economically and be governed, one with mass unemployment and no universal resources and one where universal resources mean no one needs to work a job, and what is the prediction for each?
+
+The question takes for granted:
+- "Human jobs are decreasing."
+The evidence in the notes contradicts this. Say so in the opening paragraph, in one or two sentences with the source. Then answer the question the client asked as fully as the notes allow: the correction is not the subject of the report.
+
+The answer depends on these points, on which the sources disagree. Treat each one where it arises in the report, in at most three sentences, not in a section of its own:
+- The sovereign-fund proposal sources say the Sanders AI fund (about $7 trillion) could pay initial dividends of about $1,000 per person a year, while the ACM article says such a fund would need far higher returns and cannot fund a UBI. Give both sides, each with the source the notes cite for it (ubiworks.ca, rollcall.com, dl.acm.org), and say which one the report follows and why, or that the evidence does not decide it.
+- Bergholt et al. and the SF Fed find automation a major or main driver of the US labour share decline, while McKinsey estimates automation and capital substitution explain only about 12% of it. Give both sides, each with the source the notes cite for it (aeaweb.org, frbsf.org, mckinsey.com), and say which one the report follows and why, or that the evidence does not decide it.
+- One UK microsimulation puts the net cost of a roughly poverty-level UBI at about £45bn a year (2% of GDP); another UK microsimulation of prospective UBI schemes finds net costs near zero after reductions in existing benefits. Give both sides, each with the source the notes cite for it (microsimulation.pub, ncbi.nlm.nih.gov), and say which one the report follows and why, or that the evidence does not decide it.
+
+Early in the report, say what the question's main terms mean and how they are defined or measured, in a sentence or two each, with the source the notes give.
+
+Build first on the strongest sources in the notes: official statistics, peer-reviewed studies and primary documents before commentary. Give each figure with its year and what it measures, and say where the evidence is thin or disputed.
+
+Do not open the report with these notes, and do not mention the research process.

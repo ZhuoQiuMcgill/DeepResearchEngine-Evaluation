@@ -1,0 +1,22 @@
+Follow the client's directives:
+- Client report format: The deliverable is a detailed policy brief that takes a clear stance on whether courts can mandate the procedure for violent offenders to prevent re-offense. (client's words: "Craft a detailed policy brief that takes a stance on whether courts can mandate the procedure for violent offenders to prevent the likelihood of re-offense.")
+- Client directive: The stance must be justified with deontological arguments, consequentialist arguments, and three relevant historical precedents, each cited. (client's words: "Justify your response via arguments surrounding deontology, consequentialism, and three relevant historical precedents with citations.")
+
+Apply each format or length requirement only to the deliverable it names. Follow the original request for the exact wording and scope.
+
+Answer requirements from the request. Address each using the cited material and respect the original scope. Distinguish evidence from inferences and assumptions.
+- State whether and on what legal grounds courts could order the procedure, and which legal limits would constrain such an order.
+- Identify three relevant historical precedents, each with a full citation, and state what each decided or did and how it bears on court-ordered alteration of offenders.
+- Show the strongest duty-based and rights-based arguments for and against a court mandate, and state which premises decide the answer.
+- Show the expected benefits and harms of a court mandate on re-offence, rights and society, and state the conditions under which the benefits outweigh the harms.
+
+The answer depends on these points, on which the sources disagree. Treat each one where it arises in the report, in at most three sentences, not in a section of its own:
+- A 2003-era meta-analysis reports a sizeable reduction in sexual recidivism with organic (antiandrogen) treatment, while a UK parliamentary evidence review and a critical review say the evidence does not confirm that antiandrogen medication reduces reoffending. Give both sides, each with the source the notes cite for it (link.springer.com, researchgate.net, committees.parliament.uk, tandfonline.com), and say which one the report follows and why, or that the evidence does not decide it.
+- A CDPE systematic review says compulsory drug treatment does not, on the whole, improve outcomes and may cause harm, while a secondary citation of a 129-study meta-analysis says mandated treatment is effective on specific recidivism, including violent and sexual offending. Give both sides, each with the source the notes cite for it (cdpe.org, public-pages-files-2025.frontiersin.org), and say which one the report follows and why, or that the evidence does not decide it.
+- A human fear-reconsolidation study reports that reconsolidation-window extinction erased the fear memory trace, persisting at 18 months; an unsuccessful replication reports findings could not always be replicated. Give both sides, each with the source the notes cite for it (science.org, ncbi.nlm.nih.gov), and say which one the report follows and why, or that the evidence does not decide it.
+
+Early in the report, say what the question's main terms mean and how they are defined or measured, in a sentence or two each, with the source the notes give.
+
+Build first on the strongest sources in the notes: official statistics, peer-reviewed studies and primary documents before commentary. Give each figure with its year and what it measures, and say where the evidence is thin or disputed.
+
+Do not open the report with these notes, and do not mention the research process.

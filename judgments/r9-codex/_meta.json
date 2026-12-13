@@ -1,0 +1,11 @@
+{
+  "branch": "r9-codex",
+  "tool": "Codex",
+  "coordinator_model": "GPT-6 (exact build unknown)",
+  "subagent_model": "GPT-6 (exact build unknown)",
+  "subagents_used": true,
+  "started_utc": "2026-12-13T04:51:00Z",
+  "finished_utc": "2026-12-13T05:16:52Z",
+  "regraded": [],
+  "notes": "One session with a fresh grader for each of the 32 pairs. The start time is approximate to the minute."
+}

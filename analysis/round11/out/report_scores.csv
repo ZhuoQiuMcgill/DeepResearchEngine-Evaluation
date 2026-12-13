@@ -1,0 +1,65 @@
+report_id,pair_id,rubric_id,model,pipeline,judge,total,Explicit Criteria,Implicit Criteria,Synthesis of Information,Instruction Following,Communication Quality,References & Citation Quality
+Rb725a448,P01,Q29,nano54,baseline,Fable 5.2,0.6959,1.0,0.6818,0.5,,0.8,0.0
+Rb725a448,P01,Q29,nano54,baseline,Astra,0.6892,1.0,0.6818,0.4706,,0.8,0.0
+R40fd2d02,P01,Q29,nano54,ebd,Fable 5.2,0.5405,1.0,0.4091,0.1765,,0.8,0.0
+R40fd2d02,P01,Q29,nano54,ebd,Astra,0.5405,1.0,0.4091,0.1765,,0.8,0.0
+Raca0af54,P02,Q41,nano54,baseline,Fable 5.2,0.1591,0.1667,0.26,,,0.5,
+Raca0af54,P02,Q41,nano54,baseline,Astra,0.3636,0.3333,0.52,,,0.5,
+Rfce3bf79,P02,Q41,nano54,ebd,Fable 5.2,0.3182,0.1667,0.38,,,0.5,
+Rfce3bf79,P02,Q41,nano54,ebd,Astra,0.5341,0.3333,0.66,,,0.5,
+R2602d260,P03,Q42,nano54,baseline,Fable 5.2,0.6389,0.6889,0.4,,,1.0,1.0
+R2602d260,P03,Q42,nano54,baseline,Astra,0.7361,0.7333,0.65,,,1.0,1.0
+Rb03af5c2,P03,Q42,nano54,ebd,Fable 5.2,0.6389,0.6778,0.425,,,1.0,1.0
+Rb03af5c2,P03,Q42,nano54,ebd,Astra,0.7847,0.8333,0.6,,,1.0,1.0
+R7992cd71,P04,Q33,nano54,baseline,Fable 5.2,0.391,0.569,0.0,0.2667,0.3571,0.0,1.0
+R7992cd71,P04,Q33,nano54,baseline,Astra,0.4744,0.7931,0.0,0.2667,0.3571,0.0,1.0
+R1ca755a0,P04,Q33,nano54,ebd,Fable 5.2,0.7244,0.931,0.1667,1.0,0.5357,0.0,1.0
+R1ca755a0,P04,Q33,nano54,ebd,Astra,0.6603,0.931,0.4167,0.3,0.7143,0.0,1.0
+Re93a9df5,P05,Q36,nano54,ebd,Fable 5.2,0.6405,0.6538,0.6167,,0.7273,0.0,
+Re93a9df5,P05,Q36,nano54,ebd,Astra,0.5868,0.5705,0.6167,,0.7273,0.0,
+R1d9f72c5,P05,Q36,nano54,baseline,Fable 5.2,0.7025,0.7115,0.6833,,0.7273,0.5,
+R1d9f72c5,P05,Q36,nano54,baseline,Astra,0.6736,0.7115,0.5667,,0.7273,0.5,
+R8dda827f,P06,Q40,nano54,ebd,Fable 5.2,0.5156,0.8824,0.6667,0.0,0.25,0.2222,
+R8dda827f,P06,Q40,nano54,ebd,Astra,0.5547,0.8824,0.7857,0.0,0.25,0.2222,
+R9e959343,P06,Q40,nano54,baseline,Fable 5.2,0.6719,1.0,0.8571,0.4444,0.25,0.2222,
+R9e959343,P06,Q40,nano54,baseline,Astra,0.6797,1.0,0.8571,0.4444,0.3125,0.2222,
+Re5382470,P07,Q35,nano54,ebd,Fable 5.2,0.7,0.6552,0.5,0.7105,0.7222,1.0,1.0
+Re5382470,P07,Q35,nano54,ebd,Astra,0.6235,0.7414,0.5,0.5789,0.2778,1.0,1.0
+R419da0b6,P07,Q35,nano54,baseline,Fable 5.2,0.6706,0.6552,0.5,0.6447,0.7222,1.0,1.0
+R419da0b6,P07,Q35,nano54,baseline,Astra,0.5941,0.7414,0.5,0.5132,0.2778,1.0,1.0
+Rc8ce55cb,P08,Q32,nano54,ebd,Fable 5.2,0.5268,0.3542,0.6471,0.5714,,0.75,
+Rc8ce55cb,P08,Q32,nano54,ebd,Astra,0.5179,0.4167,0.6471,0.5714,,0.5,
+R3304b5b5,P08,Q32,nano54,baseline,Fable 5.2,0.4821,0.3542,0.6765,0.0,,0.875,
+R3304b5b5,P08,Q32,nano54,baseline,Astra,0.5446,0.4167,0.6765,0.4286,,0.75,
+R0fd8f2e2,P09,Q38,nano54,ebd,Fable 5.2,0.5,0.5875,0.52,0.0,,0.5,
+R0fd8f2e2,P09,Q38,nano54,ebd,Astra,0.7027,0.725,0.76,1.0,,1.0,
+Rb5773d75,P09,Q38,nano54,baseline,Fable 5.2,0.5541,0.6625,0.34,1.0,,0.5,
+Rb5773d75,P09,Q38,nano54,baseline,Astra,0.6351,0.725,0.46,1.0,,1.0,
+R870425bf,P10,Q34,nano54,ebd,Fable 5.2,0.4938,0.5893,0.4167,0.5172,,-0.5,1.0
+R870425bf,P10,Q34,nano54,ebd,Astra,0.575,0.5893,0.5278,0.7069,,-0.5,0.5
+R585333f5,P10,Q34,nano54,baseline,Fable 5.2,0.3438,0.5357,0.1389,0.2931,,-0.1667,1.0
+R585333f5,P10,Q34,nano54,baseline,Astra,0.425,0.5357,0.0833,0.5862,,-0.1667,0.5
+R35ce5d1d,P11,Q30,nano54,baseline,Fable 5.2,0.3947,0.7941,0.25,0.3529,,,
+R35ce5d1d,P11,Q30,nano54,baseline,Astra,0.6184,1.0,0.5238,0.4706,,,
+R1f276a1e,P11,Q30,nano54,ebd,Fable 5.2,0.5197,1.0,0.3571,0.4412,,,
+R1f276a1e,P11,Q30,nano54,ebd,Astra,0.5461,0.7059,0.5119,0.4706,,,
+Rbf6e3135,P12,Q31,nano54,baseline,Fable 5.2,0.6058,0.7143,0.5,0.0,,0.5,
+Rbf6e3135,P12,Q31,nano54,baseline,Astra,0.5769,0.6964,0.4048,0.0,,1.0,
+R3eaa3524,P12,Q31,nano54,ebd,Fable 5.2,0.6442,0.6786,0.5952,0.0,,1.0,
+R3eaa3524,P12,Q31,nano54,ebd,Astra,0.7404,0.7321,0.7619,0.0,,1.0,
+R9397bfde,P13,Q39,nano54,baseline,Fable 5.2,0.5,1.0,0.3846,0.3125,,0.5,1.0
+R9397bfde,P13,Q39,nano54,baseline,Astra,0.6,1.0,0.5192,0.4062,,1.0,1.0
+Rcb266d65,P13,Q39,nano54,ebd,Fable 5.2,0.5,1.0,0.3654,0.3125,,1.0,1.0
+Rcb266d65,P13,Q39,nano54,ebd,Astra,0.6273,1.0,0.5192,0.5,,1.0,1.0
+Rd017b401,P14,Q37,nano54,ebd,Fable 5.2,0.8167,1.0,0.5278,1.0,0.6429,1.0,1.0
+Rd017b401,P14,Q37,nano54,ebd,Astra,0.8167,1.0,0.6667,1.0,0.2857,1.0,1.0
+Rbac26fef,P14,Q37,nano54,baseline,Fable 5.2,0.7667,0.9444,0.4444,1.0,0.6429,1.0,1.0
+Rbac26fef,P14,Q37,nano54,baseline,Astra,0.75,0.9444,0.5833,1.0,0.2857,0.8,1.0
+Rb5d06852,P15,Q27,nano54,ebd,Fable 5.2,0.6014,0.8864,0.6538,0.5714,0.0,-0.6667,1.0
+Rb5d06852,P15,Q27,nano54,ebd,Astra,0.6232,0.8864,0.7692,0.5714,0.0,-1.1667,1.0
+Rbe319d43,P15,Q27,nano54,baseline,Fable 5.2,0.6812,1.0,0.7692,0.5714,0.0,-0.6667,1.0
+Rbe319d43,P15,Q27,nano54,baseline,Astra,0.6594,1.0,0.7692,0.5714,0.0,-1.1667,1.0
+R38279adf,P16,Q28,nano54,baseline,Fable 5.2,0.5864,0.7738,0.6,0.7,0.0385,0.25,
+R38279adf,P16,Q28,nano54,baseline,Astra,0.5494,0.6548,0.8,0.7,0.3462,-0.4167,
+R0f082be8,P16,Q28,nano54,ebd,Fable 5.2,0.4506,0.6429,0.6,0.35,0.0385,-0.0833,
+R0f082be8,P16,Q28,nano54,ebd,Astra,0.5247,0.6548,0.8,0.7,0.1923,-0.4167,

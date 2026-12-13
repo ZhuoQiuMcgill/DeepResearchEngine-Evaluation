@@ -1,0 +1,35 @@
+Follow the client's directives:
+- Client scope limit: Select several pivotal episodes whose moral tension the writer judges most acute. (client's words: "Select several pivotal episodes from the Rāmāyaṇa whose moral tension you consider most acute.")
+- Client scope limit: Each episode needs a concise narrative outline and at least two variant tellings from other literary traditions. (client's words: "For each episode, supply a concise narrative outline, engage at least two variant tellings from other literary traditions, and articulate the dharmic conflict you discern.")
+- Client scope limit: Situate the conflict in a broader philosophical conversation, drawing at discretion on Upaniṣads, Bhagavad-Gītā, Nyāya or Mīmāṃsā, or comparable sources; then pose and address a substantive counter-reading. (client's words: "Situate that conflict within a broader philosophical conversation, drawing, at your discretion, on the Upaniṣads, the Bhagavad-Gītā, the schools of Nyāya or Mīmāṃsā, or comparable sources; then pose a substantive counter-reading and address it.")
+- Client scope limit: Conclude by mapping the lesson onto a contemporary circumstance, tracing step by step the reasoning of an ethically informed response. (client's words: "Conclude by mapping the lesson onto a contemporary circumstance and tracing, step by step, the reasoning that would guide an ethically informed response.")
+- Client report format: Scholarly tone, coherent structure and clear citations. (client's words: "Maintain a scholarly tone, coherent structure, and clear citations, but avoid prefabricated templates so that genuine interpretive thought is required.")
+
+Apply each format or length requirement only to the deliverable it names. Follow the original request for the exact wording and scope.
+
+Answer requirements from the request. Address each using the cited material and respect the original scope. Distinguish evidence from inferences and assumptions.
+- Each chosen episode has a concise outline tied to a named recension and passage, and the choice is justified by its moral tension.
+- For each episode, at least two non-Vālmīki tellings are compared, showing where they change the moral weight of the conflict.
+- For each episode the dharmic conflict is stated as a clash of duties or values, and is placed against at least one philosophical account of dharma that explains why the clash is hard.
+- A substantive counter-reading is stated in its strongest form, tested against the textual and philosophical evidence, and its answer is shown to hold or to fail.
+- A contemporary circumstance is chosen, and the step-by-step reasoning from the lessons of the episodes to an ethically informed response is set out, with its limits stated.
+
+Evidence may be incomplete for these points. Use any support in the notes, state material limits where relevant and avoid unsupported conclusions.
+- How do the Jain Paumacariya (Vimalasūri), the Buddhist Daśaratha-jātaka, and the Tamil Irāmāvatāram (Kamban) retell Daśaratha's promise, the exile, and the killing of Vālin, and what do they change in the moral reasoning?
+- What do contemporary studies report about how people and institutions decide between a rule or promise and the harm it causes in cases such as family obligation, public office, or community justice?
+
+The question was read as: Analyse several pivotal episodes of the Rāmāyaṇa chosen for their acute moral tension: outline each, compare at least two variant tellings from other literary traditions, state the dharmic conflict in each, set it against Indian philosophical discussion of dharma, test it with a substantive counter-reading, and apply the resulting lesson to a contemporary circumstance through explicit step-by-step reasoning.
+
+The answer depends on these points, on which the sources disagree. Treat each one where it arises in the report, in at most three sentences, not in a section of its own:
+- One source states that the Vālmīki sequence has Rāma shoot Vālin from concealment; another states that the Valmiki text has no reference to hiding and that Rāma shot from the front. Give both sides, each with the source the notes cite for it (blog.dharma-renaissance.org, swarajyamag.com, lordrama.co.in), and say which one the report follows and why, or that the evidence does not decide it.
+- One source reports that Rāmānuja reads Gītā 3.35 as contrasting karma-yoga with jñāna-yoga, with svadharma as one's own duty though defective; another reports that Rāmānuja and Vedānta Deśika read svadharma as Arjuna's own duty of fighting in the war. Give both sides, each with the source the notes cite for it (yugalsarkar.com, studyvedanta.com, groups.google.com), and say which one the report follows and why, or that the evidence does not decide it.
+- One source argues that the Vālmīki text contains later-added books (Bāla and Uttara), while another argues the Uttarakāṇḍa is authentic and that Sītā's banishment is foreshadowed in the Bāla Kāṇḍa. Give both sides, each with the source the notes cite for it (academia.edu, indica.today), and say which one the report follows and why, or that the evidence does not decide it.
+
+Evidence to keep apart:
+- Some evidence falls outside the question's time frame: The IPC s.81 necessity excuse is stated in the present tense, while the frame is 2026, when the IPC has been replaced by the BNS, as another finding in the same batch notes. Use it only as context and say so.
+
+Early in the report, say what the question's main terms mean and how they are defined or measured, in a sentence or two each, with the source the notes give.
+
+Build first on the strongest sources in the notes: official statistics, peer-reviewed studies and primary documents before commentary. Give each figure with its year and what it measures, and say where the evidence is thin or disputed.
+
+Do not open the report with these notes, and do not mention the research process.

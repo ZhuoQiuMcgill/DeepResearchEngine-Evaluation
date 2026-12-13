@@ -1,0 +1,21 @@
+Follow the client's directives:
+- Client scope limit: The debate must consider democratic principles, cognitive development and decline, intergenerational equity, and the balance between inclusivity and informed decision-making. (client's words: "Consider democratic principles, cognitive development and decline, intergenerational equity, and the balance between inclusivity and informed decision-making.")
+
+Answer requirements from the request. Address each using the cited material and respect the original scope. Distinguish evidence from inferences and assumptions.
+- State the minimum and maximum voting-age rules in force in main democracies and the proposals to change them, with ages and dates.
+- Compare how the main democratic theories justify or reject age-based exclusion, and what evidence bears on the trade-off between inclusion and informed decision-making.
+- Assess whether cognitive development before adulthood and cognitive decline in old age are reliable grounds for voting age limits, and how far that evidence bears on voting judgement.
+- Show how the age structure of the electorate shapes policy outcomes for different generations, and whether age limits or voting rules would change those outcomes in either direction.
+
+The question was read as: Should there be minimum or maximum age limits for voting, and what do the arguments on democratic principles, cognitive development and decline, intergenerational equity, and inclusion versus informed decision-making show?
+
+The answer depends on these points, on which the sources disagree. Treat each one where it arises in the report, in at most three sentences, not in a section of its own:
+- A study of cognitively impaired older adults finds cognitive decline weakens the link between ideology and policy choices, while a companion paper argues most older people compensate, and a model projects correct voting near half by age 90. Give both sides, each with the source the notes cite for it (researchgate.net, psmag.com, pmc.ncbi.nlm.nih.gov, ifp.nyu.edu), and say which one the report follows and why, or that the evidence does not decide it.
+- One review states that 16–17-year-olds are less politically mature than adults, while a Latin American panel study finds 16–17-year-olds' maturity comparable to 18–19-year-olds and only weakly associated with age. Give both sides, each with the source the notes cite for it (vote16usa.org, static1.squarespace.com, tandfonline.com), and say which one the report follows and why, or that the evidence does not decide it.
+- One Austrian study reports 16–17-year-olds' political knowledge similar to voters up to age 31, while an Austrian review reports first-time voters' knowledge somewhat lower than older cohorts in studies to date. Give both sides, each with the source the notes cite for it (lwvme.org, researchgate.net), and say which one the report follows and why, or that the evidence does not decide it.
+
+Early in the report, say what the question's main terms mean and how they are defined or measured, in a sentence or two each, with the source the notes give.
+
+Build first on the strongest sources in the notes: official statistics, peer-reviewed studies and primary documents before commentary. Give each figure with its year and what it measures, and say where the evidence is thin or disputed.
+
+Do not open the report with these notes, and do not mention the research process.

@@ -1,0 +1,181 @@
+round,report_id,pair_id,rubric_id,model,pipeline,judge,total,Explicit Criteria,Implicit Criteria,Synthesis of Information,Instruction Following,Communication Quality,References & Citation Quality
+1,Rfca19ca9,P01,Q2,deepseek,baseline,Fable 5.2,0.8302,1.0,0.7308,0.7727,0.4,,
+1,Rfca19ca9,P01,Q2,deepseek,baseline,Astra,0.7453,1.0,0.5,0.9091,-0.2,,
+1,Rfca19ca9,P01,Q2,deepseek,baseline,Neon,0.7358,1.0,0.5769,0.6364,0.1,,
+1,R78f84095,P01,Q2,deepseek,ebd,Fable 5.2,0.7642,1.0,0.6923,0.6364,0.1,,
+1,R78f84095,P01,Q2,deepseek,ebd,Astra,0.783,1.0,0.7692,0.7727,-0.2,,
+1,R78f84095,P01,Q2,deepseek,ebd,Neon,0.6981,1.0,0.6154,0.4091,0.1,,
+1,Raa9ef728,P02,Q1,luna,baseline,Fable 5.2,0.4811,0.4706,0.3929,,0.4286,0.75,
+1,Raa9ef728,P02,Q1,luna,baseline,Astra,0.5377,0.4706,0.6071,,0.4286,0.75,
+1,Raa9ef728,P02,Q1,luna,baseline,Neon,0.4245,0.4706,0.1786,,0.4286,0.75,
+1,R034a901b,P02,Q1,luna,ebd,Fable 5.2,0.7264,0.7353,1.0,,0.4286,0.75,
+1,R034a901b,P02,Q1,luna,ebd,Astra,0.6038,0.6176,0.8929,,0.4286,0.375,
+1,R034a901b,P02,Q1,luna,ebd,Neon,0.6604,0.6176,0.8929,,0.4286,0.75,
+1,Ra5f2deb5,P03,Q6,deepseek,baseline,Fable 5.2,0.8596,0.8594,0.8431,,,1.0,
+1,Ra5f2deb5,P03,Q6,deepseek,baseline,Astra,0.9438,0.9375,0.9412,,,1.0,
+1,Ra5f2deb5,P03,Q6,deepseek,baseline,Neon,0.8596,0.8594,0.8431,,,1.0,
+1,R8043808e,P03,Q6,deepseek,ebd,Fable 5.2,0.7079,0.7344,0.6569,,,1.0,
+1,R8043808e,P03,Q6,deepseek,ebd,Astra,0.8315,0.875,0.7843,,,1.0,
+1,R8043808e,P03,Q6,deepseek,ebd,Neon,0.6742,0.7344,0.6275,,,0.75,
+1,R4141c12b,P04,Q5,deepseek,baseline,Fable 5.2,0.5581,0.625,0.6176,0.3889,0.5,,
+1,R4141c12b,P04,Q5,deepseek,baseline,Astra,0.6744,0.7083,0.7941,0.2222,1.0,,
+1,R4141c12b,P04,Q5,deepseek,baseline,Neon,0.5581,0.5833,0.6176,0.1667,1.0,,
+1,R1ed5f054,P04,Q5,deepseek,ebd,Fable 5.2,0.6279,0.5,0.6176,0.6111,1.0,,
+1,R1ed5f054,P04,Q5,deepseek,ebd,Astra,0.593,0.5417,0.7059,0.2222,1.0,,
+1,R1ed5f054,P04,Q5,deepseek,ebd,Neon,0.5349,0.4167,0.6176,0.2778,1.0,,
+1,R2d9a5efe,P05,Q4,haiku,baseline,Fable 5.2,0.6176,0.9444,0.0,0.7143,0.4333,1.0,
+1,R2d9a5efe,P05,Q4,haiku,baseline,Astra,0.6176,1.0,0.0,0.7143,0.3667,1.0,
+1,R2d9a5efe,P05,Q4,haiku,baseline,Neon,0.549,0.8889,0.0,0.7143,0.2667,1.0,
+1,R1e5aebd8,P05,Q4,haiku,ebd,Fable 5.2,0.6961,0.9444,0.0,1.0,0.5667,1.0,
+1,R1e5aebd8,P05,Q4,haiku,ebd,Astra,0.7157,0.9444,0.5,1.0,0.3667,1.0,
+1,R1e5aebd8,P05,Q4,haiku,ebd,Neon,0.6471,0.8333,0.0,1.0,0.5333,1.0,
+1,R969411e8,P06,Q3,deepseek,baseline,Fable 5.2,0.8333,0.8837,0.8125,0.75,,0.0,1.0
+1,R969411e8,P06,Q3,deepseek,baseline,Astra,0.7727,0.8837,0.5,1.0,,0.0,1.0
+1,R969411e8,P06,Q3,deepseek,baseline,Neon,0.7955,0.8837,0.6562,0.75,,0.0,1.0
+1,Rf7507816,P06,Q3,deepseek,ebd,Fable 5.2,0.8561,1.0,0.5938,0.75,,0.0,1.0
+1,Rf7507816,P06,Q3,deepseek,ebd,Astra,0.8333,1.0,0.4375,1.0,,0.0,1.0
+1,Rf7507816,P06,Q3,deepseek,ebd,Neon,0.8561,1.0,0.5938,0.75,,0.0,1.0
+1,Rc4b44883,P07,Q6,luna,baseline,Fable 5.2,0.5899,0.8125,0.4608,,,0.5,
+1,Rc4b44883,P07,Q6,luna,baseline,Astra,0.7303,0.9375,0.6275,,,0.5,
+1,Rc4b44883,P07,Q6,luna,baseline,Neon,0.5787,0.875,0.4314,,,0.25,
+1,R66864aa0,P07,Q6,luna,ebd,Fable 5.2,0.7079,0.8125,0.6078,,,1.0,
+1,R66864aa0,P07,Q6,luna,ebd,Astra,0.8596,0.9375,0.7941,,,1.0,
+1,R66864aa0,P07,Q6,luna,ebd,Neon,0.6854,0.875,0.5882,,,0.5,
+1,R8b85546d,P08,Q3,luna,baseline,Fable 5.2,0.697,0.8372,0.4375,0.5,,0.0,1.0
+1,R8b85546d,P08,Q3,luna,baseline,Astra,0.697,0.7907,0.4375,1.0,,0.0,1.0
+1,R8b85546d,P08,Q3,luna,baseline,Neon,0.4924,0.5698,0.25,0.75,,0.0,1.0
+1,R4bd8e6a2,P08,Q3,luna,ebd,Fable 5.2,0.6364,0.7442,0.4375,0.5,,0.0,1.0
+1,R4bd8e6a2,P08,Q3,luna,ebd,Astra,0.6212,0.6744,0.4375,1.0,,0.0,1.0
+1,R4bd8e6a2,P08,Q3,luna,ebd,Neon,0.5303,0.6279,0.25,0.75,,0.0,1.0
+1,Ra63a939f,P09,Q3,haiku,baseline,Fable 5.2,0.6591,0.7209,0.5938,0.75,,0.0,0.0
+1,Ra63a939f,P09,Q3,haiku,baseline,Astra,0.5303,0.5581,0.4375,1.0,,0.0,0.0
+1,Ra63a939f,P09,Q3,haiku,baseline,Neon,0.4697,0.4884,0.4375,0.75,,0.0,0.0
+1,R6c0f5d6b,P09,Q3,haiku,ebd,Fable 5.2,0.75,0.8372,0.5938,0.75,,0.0,1.0
+1,R6c0f5d6b,P09,Q3,haiku,ebd,Astra,0.697,0.7907,0.4375,1.0,,0.0,1.0
+1,R6c0f5d6b,P09,Q3,haiku,ebd,Neon,0.7121,0.7791,0.5938,0.75,,0.0,1.0
+1,R5c3f3c58,P10,Q1,deepseek,baseline,Fable 5.2,0.5094,0.8529,0.6786,,0.1429,0.125,
+1,R5c3f3c58,P10,Q1,deepseek,baseline,Astra,0.3868,0.5882,0.6786,,0.1429,-0.125,
+1,R5c3f3c58,P10,Q1,deepseek,baseline,Neon,0.3962,0.7353,0.6786,,0.0714,-0.25,
+1,R9ae2dd8e,P10,Q1,deepseek,ebd,Fable 5.2,0.783,1.0,0.8929,,0.4286,0.75,
+1,R9ae2dd8e,P10,Q1,deepseek,ebd,Astra,0.5377,0.8824,0.6786,,0.1429,0.25,
+1,R9ae2dd8e,P10,Q1,deepseek,ebd,Neon,0.6981,0.8824,0.8929,,0.4286,0.4375,
+1,Rba52f8e6,P11,Q2,luna,baseline,Fable 5.2,0.8302,1.0,0.7308,0.5,1.0,,
+1,Rba52f8e6,P11,Q2,luna,baseline,Astra,0.8396,0.8958,0.7692,0.7273,1.0,,
+1,Rba52f8e6,P11,Q2,luna,baseline,Neon,0.7264,0.8958,0.5,0.5,1.0,,
+1,R554359a1,P11,Q2,luna,ebd,Fable 5.2,0.8679,1.0,0.7692,0.6364,1.0,,
+1,R554359a1,P11,Q2,luna,ebd,Astra,0.9151,1.0,0.7692,0.8636,1.0,,
+1,R554359a1,P11,Q2,luna,ebd,Neon,0.8113,1.0,0.5385,0.6364,1.0,,
+1,R967ed13f,P12,Q5,haiku,baseline,Fable 5.2,0.3953,0.4583,0.3529,0.3333,0.5,,
+1,R967ed13f,P12,Q5,haiku,baseline,Astra,0.2326,0.4583,0.4412,-0.3333,0.0,,
+1,R967ed13f,P12,Q5,haiku,baseline,Neon,0.1047,0.25,0.1176,-0.0556,0.0,,
+1,Rd7f622fa,P12,Q5,haiku,ebd,Fable 5.2,0.3605,0.375,0.3235,0.3333,0.5,,
+1,Rd7f622fa,P12,Q5,haiku,ebd,Astra,0.2442,0.4583,0.3824,-0.1667,0.0,,
+1,Rd7f622fa,P12,Q5,haiku,ebd,Neon,0.1744,0.25,0.2059,0.1111,0.0,,
+1,R774140a0,P13,Q1,haiku,baseline,Fable 5.2,0.6509,0.7353,0.8929,,0.4286,0.4375,
+1,R774140a0,P13,Q1,haiku,baseline,Astra,0.4811,0.5882,0.8929,,0.1429,0.125,
+1,R774140a0,P13,Q1,haiku,baseline,Neon,0.5755,0.7353,0.8929,,0.1429,0.4375,
+1,R4149814b,P13,Q1,haiku,ebd,Fable 5.2,0.783,1.0,0.8929,,0.4286,0.75,
+1,R4149814b,P13,Q1,haiku,ebd,Astra,0.6132,0.8824,0.6786,,0.1429,0.75,
+1,R4149814b,P13,Q1,haiku,ebd,Neon,0.566,0.7353,0.6786,,0.1429,0.75,
+1,R6b7b9320,P14,Q4,luna,baseline,Fable 5.2,0.5784,0.9444,0.0,1.0,0.1667,1.0,
+1,R6b7b9320,P14,Q4,luna,baseline,Astra,0.598,1.0,0.0,1.0,0.1667,1.0,
+1,R6b7b9320,P14,Q4,luna,baseline,Neon,0.5196,0.8333,0.0,1.0,0.1667,0.6667,
+1,R02c60ab6,P14,Q4,luna,ebd,Fable 5.2,0.7255,0.8333,0.25,1.0,0.6667,1.0,
+1,R02c60ab6,P14,Q4,luna,ebd,Astra,0.7353,0.8333,0.25,1.0,0.7,1.0,
+1,R02c60ab6,P14,Q4,luna,ebd,Neon,0.598,0.6667,0.25,1.0,0.5,0.6667,
+1,R0b63ad33,P15,Q4,deepseek,baseline,Fable 5.2,0.8333,1.0,0.5,1.0,0.7,1.0,
+1,R0b63ad33,P15,Q4,deepseek,baseline,Astra,0.7941,1.0,0.5,0.7143,0.7,1.0,
+1,R0b63ad33,P15,Q4,deepseek,baseline,Neon,0.6961,0.8333,0.0,1.0,0.7,1.0,
+1,Rf02a6770,P15,Q4,deepseek,ebd,Fable 5.2,0.8235,1.0,0.5,1.0,0.6667,1.0,
+1,Rf02a6770,P15,Q4,deepseek,ebd,Astra,0.8235,1.0,0.5,1.0,0.6667,1.0,
+1,Rf02a6770,P15,Q4,deepseek,ebd,Neon,0.7451,0.8889,0.5,1.0,0.5333,1.0,
+1,R259f7199,P16,Q5,luna,baseline,Fable 5.2,0.3953,0.5417,0.4412,0.0556,0.5,,
+1,R259f7199,P16,Q5,luna,baseline,Astra,0.5,0.5417,0.6765,-0.1667,1.0,,
+1,R259f7199,P16,Q5,luna,baseline,Neon,0.3023,0.4167,0.4118,-0.1667,0.5,,
+1,R2b3806b5,P16,Q5,luna,ebd,Fable 5.2,0.4535,0.4583,0.4412,0.4444,0.5,,
+1,R2b3806b5,P16,Q5,luna,ebd,Astra,0.5349,0.4583,0.6176,0.2222,1.0,,
+1,R2b3806b5,P16,Q5,luna,ebd,Neon,0.2442,0.3333,0.2353,0.0,0.5,,
+1,R3192adf5,P17,Q2,haiku,baseline,Fable 5.2,0.7736,1.0,0.5385,0.7273,0.4,,
+1,R3192adf5,P17,Q2,haiku,baseline,Astra,0.6887,1.0,0.5,0.6364,-0.2,,
+1,R3192adf5,P17,Q2,haiku,baseline,Neon,0.6792,1.0,0.4615,0.5,0.1,,
+1,R3136477c,P17,Q2,haiku,ebd,Fable 5.2,0.8585,1.0,0.8462,0.7727,0.4,,
+1,R3136477c,P17,Q2,haiku,ebd,Astra,0.8019,1.0,0.8462,0.7727,-0.2,,
+1,R3136477c,P17,Q2,haiku,ebd,Neon,0.783,1.0,0.7692,0.6364,0.1,,
+1,R44a744c2,P18,Q6,haiku,baseline,Fable 5.2,0.764,0.875,0.6667,,,1.0,
+1,R44a744c2,P18,Q6,haiku,baseline,Astra,0.809,0.9375,0.7059,,,1.0,
+1,R44a744c2,P18,Q6,haiku,baseline,Neon,0.7135,0.8125,0.6471,,,0.75,
+1,R0f1a2446,P18,Q6,haiku,ebd,Fable 5.2,0.618,0.875,0.4412,,,0.75,
+1,R0f1a2446,P18,Q6,haiku,ebd,Astra,0.736,0.9375,0.6078,,,0.75,
+1,R0f1a2446,P18,Q6,haiku,ebd,Neon,0.5393,0.8125,0.402,,,0.25,
+3,R27e4287f,P01,Q7,haiku,baseline,Fable 5.2,0.8646,0.8125,0.9524,0.7857,,0.5,1.0
+3,R27e4287f,P01,Q7,haiku,baseline,Astra,0.8125,0.8125,0.7619,1.0,,0.5,1.0
+3,R27e4287f,P01,Q7,haiku,baseline,Neon,0.7812,0.5625,0.9524,0.7857,,0.5,1.0
+3,R0ac899bc,P01,Q7,haiku,ebd,Fable 5.2,0.8646,0.8125,0.9524,0.7857,,0.5,1.0
+3,R0ac899bc,P01,Q7,haiku,ebd,Astra,0.875,1.0,0.7619,1.0,,0.5,1.0
+3,R0ac899bc,P01,Q7,haiku,ebd,Neon,0.7812,0.5625,0.9524,0.7857,,0.5,1.0
+3,R4691159c,P02,Q10,haiku,baseline,Fable 5.2,0.8402,1.0,0.7755,0.8824,0.7727,,
+3,R4691159c,P02,Q10,haiku,baseline,Astra,0.8351,1.0,0.7755,1.0,0.5455,,
+3,R4691159c,P02,Q10,haiku,baseline,Neon,0.7062,0.875,0.6837,0.5294,0.7727,,
+3,R87975548,P02,Q10,haiku,ebd,Fable 5.2,0.7423,1.0,0.6633,0.7647,0.5909,,
+3,R87975548,P02,Q10,haiku,ebd,Astra,0.634,0.75,0.6531,0.6176,0.3636,,
+3,R87975548,P02,Q10,haiku,ebd,Neon,0.6701,0.875,0.6122,0.6471,0.5909,,
+3,Rea7336e3,P03,Q8,deepseek,baseline,Fable 5.2,0.7982,0.875,0.8833,0.7059,,0.0,0.5
+3,Rea7336e3,P03,Q8,deepseek,baseline,Astra,0.8421,0.875,0.9667,0.7059,,0.0,0.5
+3,Rea7336e3,P03,Q8,deepseek,baseline,Neon,0.7763,0.9375,0.8167,0.7059,,0.0,0.5
+3,R6c237939,P03,Q8,deepseek,ebd,Fable 5.2,0.8421,0.9375,0.9167,0.6471,,0.0,0.75
+3,R6c237939,P03,Q8,deepseek,ebd,Astra,0.8816,0.9375,0.9333,0.7059,,0.0,1.0
+3,R6c237939,P03,Q8,deepseek,ebd,Neon,0.8026,1.0,0.8167,0.6471,,0.0,0.75
+3,Rf9ac50dc,P04,Q9,deepseek,baseline,Fable 5.2,0.8187,0.9091,0.8095,1.0,,0.5,1.0
+3,Rf9ac50dc,P04,Q9,deepseek,baseline,Astra,0.7063,0.8182,0.7738,1.0,,0.3333,0.0
+3,Rf9ac50dc,P04,Q9,deepseek,baseline,Neon,0.65,0.9091,0.6905,1.0,,0.1667,0.0
+3,Rd057357d,P04,Q9,deepseek,ebd,Fable 5.2,0.7375,0.7273,0.8095,1.0,,0.6667,0.0
+3,Rd057357d,P04,Q9,deepseek,ebd,Astra,0.6813,0.7273,0.7738,1.0,,0.3333,0.0
+3,Rd057357d,P04,Q9,deepseek,ebd,Neon,0.6312,0.6136,0.7381,1.0,,0.3333,0.0
+3,R3a01c4ac,P05,Q10,deepseek,baseline,Fable 5.2,0.933,1.0,1.0,0.8824,0.5909,,
+3,R3a01c4ac,P05,Q10,deepseek,baseline,Astra,0.9072,1.0,0.9592,1.0,0.3636,,
+3,R3a01c4ac,P05,Q10,deepseek,baseline,Neon,0.866,0.875,1.0,0.6471,0.5909,,
+3,Rb416026b,P05,Q10,deepseek,ebd,Fable 5.2,0.8918,1.0,0.9184,0.8824,0.5909,,
+3,Rb416026b,P05,Q10,deepseek,ebd,Astra,0.866,1.0,0.8776,1.0,0.3636,,
+3,Rb416026b,P05,Q10,deepseek,ebd,Neon,0.8402,0.875,0.9184,0.7353,0.5909,,
+3,R458388bd,P06,Q8,haiku,baseline,Fable 5.2,0.6842,0.9375,0.6583,0.6471,,0.0,0.5
+3,R458388bd,P06,Q8,haiku,baseline,Astra,0.7632,0.875,0.7333,0.8529,,0.0,0.75
+3,R458388bd,P06,Q8,haiku,baseline,Neon,0.636,0.9375,0.5667,0.6471,,0.0,0.5
+3,R73efea06,P06,Q8,haiku,ebd,Fable 5.2,0.6623,0.7917,0.675,0.5,,0.0,0.75
+3,R73efea06,P06,Q8,haiku,ebd,Astra,0.864,1.0,0.875,0.8529,,0.0,0.75
+3,R73efea06,P06,Q8,haiku,ebd,Neon,0.6096,0.7917,0.575,0.6471,,0.0,0.5
+3,R7cf27109,P07,Q7,deepseek,baseline,Fable 5.2,0.875,0.75,0.9524,1.0,,0.5,1.0
+3,R7cf27109,P07,Q7,deepseek,baseline,Astra,0.7917,0.75,0.7619,1.0,,0.5,1.0
+3,R7cf27109,P07,Q7,deepseek,baseline,Neon,0.875,0.75,0.9524,1.0,,0.5,1.0
+3,R421a3e59,P07,Q7,deepseek,ebd,Fable 5.2,0.7917,0.75,0.7619,1.0,,0.5,1.0
+3,R421a3e59,P07,Q7,deepseek,ebd,Astra,0.7917,0.75,0.7619,1.0,,0.5,1.0
+3,R421a3e59,P07,Q7,deepseek,ebd,Neon,0.7917,0.75,0.7619,1.0,,0.5,1.0
+3,R11872441,P08,Q8,luna,baseline,Fable 5.2,0.6404,0.7917,0.6333,0.6471,,0.0,0.5
+3,R11872441,P08,Q8,luna,baseline,Astra,0.6491,0.7917,0.65,0.6471,,0.0,0.5
+3,R11872441,P08,Q8,luna,baseline,Neon,0.5746,0.7917,0.525,0.5882,,0.0,0.5
+3,Rdd62f8d6,P08,Q8,luna,ebd,Fable 5.2,0.6535,0.7917,0.65,0.5882,,0.5,0.5
+3,Rdd62f8d6,P08,Q8,luna,ebd,Astra,0.6316,0.7917,0.6333,0.5882,,0.0,0.5
+3,Rdd62f8d6,P08,Q8,luna,ebd,Neon,0.5965,0.7917,0.5667,0.5882,,0.0,0.5
+3,R38eae8dd,P09,Q7,luna,baseline,Fable 5.2,0.75,0.375,0.9524,1.0,,0.5,1.0
+3,R38eae8dd,P09,Q7,luna,baseline,Astra,0.8125,0.5625,0.9524,1.0,,0.5,1.0
+3,R38eae8dd,P09,Q7,luna,baseline,Neon,0.75,0.375,0.9524,1.0,,0.5,1.0
+3,Rb07db048,P09,Q7,luna,ebd,Fable 5.2,0.6875,0.1875,0.9524,1.0,,0.5,1.0
+3,Rb07db048,P09,Q7,luna,ebd,Astra,0.6875,0.1875,0.9524,1.0,,0.5,1.0
+3,Rb07db048,P09,Q7,luna,ebd,Neon,0.5104,0.1875,0.619,0.7857,,0.5,1.0
+3,Ref827470,P10,Q9,haiku,baseline,Fable 5.2,0.5813,0.9091,0.5238,1.0,,0.1667,0.0
+3,Ref827470,P10,Q9,haiku,baseline,Astra,0.55,0.7045,0.6071,1.0,,0.0,0.0
+3,Ref827470,P10,Q9,haiku,baseline,Neon,0.5437,0.8182,0.4881,1.0,,0.1667,0.5
+3,R51cea2ea,P10,Q9,haiku,ebd,Fable 5.2,0.5875,0.7273,0.5238,1.0,,0.6667,0.0
+3,R51cea2ea,P10,Q9,haiku,ebd,Astra,0.5938,0.7273,0.6071,1.0,,0.3333,0.0
+3,R51cea2ea,P10,Q9,haiku,ebd,Neon,0.575,0.7273,0.5595,1.0,,0.3333,0.5
+3,Rdbcc8e14,P11,Q9,luna,baseline,Fable 5.2,0.65,0.9091,0.5952,1.0,,0.0,1.0
+3,Rdbcc8e14,P11,Q9,luna,baseline,Astra,0.6813,0.8182,0.631,1.0,,0.3333,1.0
+3,Rdbcc8e14,P11,Q9,luna,baseline,Neon,0.6188,0.9091,0.5357,1.0,,0.0,1.0
+3,R02846ae7,P11,Q9,luna,ebd,Fable 5.2,0.6375,0.7273,0.5952,1.0,,0.3333,1.0
+3,R02846ae7,P11,Q9,luna,ebd,Astra,0.5687,0.7273,0.5595,1.0,,0.3333,0.0
+3,R02846ae7,P11,Q9,luna,ebd,Neon,0.6062,0.7273,0.5714,1.0,,0.1667,1.0
+3,R63ae8a72,P12,Q10,luna,baseline,Fable 5.2,0.9021,1.0,0.898,0.8824,0.7727,,
+3,R63ae8a72,P12,Q10,luna,baseline,Astra,0.9021,1.0,0.8469,0.8824,1.0,,
+3,R63ae8a72,P12,Q10,luna,baseline,Neon,0.8299,0.875,0.8469,0.7647,0.7727,,
+3,Rf07421f8,P12,Q10,luna,ebd,Fable 5.2,0.8041,1.0,0.7449,0.7647,0.7727,,
+3,Rf07421f8,P12,Q10,luna,ebd,Astra,0.7887,1.0,0.8061,0.7647,0.3636,,
+3,Rf07421f8,P12,Q10,luna,ebd,Neon,0.7732,0.875,0.7347,0.7647,0.7727,,

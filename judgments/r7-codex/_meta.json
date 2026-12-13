@@ -1,0 +1,15 @@
+{
+  "branch": "r7-codex",
+  "tool": "Codex",
+  "coordinator_model": "gpt-6.2-astra",
+  "subagent_model": "gpt-6.2-astra",
+  "subagents_used": true,
+  "started_utc": "2026-12-13T00:43:27Z",
+  "finished_utc": "2026-12-13T00:59:12Z",
+  "regraded": [
+    "P14 report Rb7f6319f criterion 6",
+    "P15 report R687a10cd criterion 16",
+    "P15 report R687a10cd criterion 28"
+  ],
+  "notes": "One session. Each of the 16 pairs was graded by a fresh subagent. Two additional fresh subagents regraded the three judgments flagged for unmatched quotes. The remaining five warnings concern empty evidence quote lists in P11 and P12."
+}

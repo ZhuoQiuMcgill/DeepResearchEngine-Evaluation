@@ -1,0 +1,17 @@
+rubric_id,sample_id,group,domain,conceptual_breadth,logical_nesting,exploration,criteria,positive_weight_sum,negative_criteria
+Q11,684397d188c1deceb49af31a,broad,Technical Documentation,High,Deep,Medium,24,80.0,1
+Q12,684397d188c1deceb49af31c,broad,Business Planning & Research,High,Deep,Medium,22,49.0,6
+Q13,6847465956a0f6376a605362,comparison,Business Planning & Research,Simple,Intermediate,Medium,25,76.0,5
+Q14,6847465956a0f6376a6053a0,comparison,Technical Documentation,Simple,Intermediate,Medium,21,77.0,2
+Q15,6847465956a0f6376a6053aa,broad,AI & ML,High,Intermediate,Medium,33,125.0,2
+Q16,6847465956a0f6376a6053ac,broad,Hypotheticals & Philosophy,High,Deep,High,24,37.0,11
+Q17,6847465956a0f6376a6053d8,broad,Historical Analysis,High,Deep,Medium,31,50.0,12
+Q18,6847465956a0f6376a605407,broad,Hypotheticals & Philosophy,High,Deep,High,25,58.0,3
+Q19,6847465956a0f6376a60542f,comparison,Business Planning & Research,Simple,Intermediate,Medium,29,70.0,4
+Q20,6847465956a0f6376a605443,comparison,Hypotheticals & Philosophy,Simple,Deep,Medium,33,90.0,1
+Q21,6847465956a0f6376a605469,broad,Hypotheticals & Philosophy,High,Intermediate,Medium,34,82.0,2
+Q22,6847465956a0f6376a605476,comparison,Hypotheticals & Philosophy,Simple,Intermediate,High,30,78.0,3
+Q23,6847465956a0f6376a605494,broad,Hypotheticals & Philosophy,High,Deep,Medium,33,78.0,9
+Q24,6847465956a0f6376a6054a2,broad,Business Planning & Research,High,Deep,Medium,26,104.0,1
+Q25,6847465956a0f6376a6054a5,comparison,AI & ML,Simple,Deep,Medium,26,79.0,3
+Q26,6847465956a0f6376a6054c2,comparison,Hypotheticals & Philosophy,Simple,Shallow,Medium,21,56.0,3

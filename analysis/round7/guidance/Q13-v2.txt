@@ -1,0 +1,21 @@
+Follow the client's directives:
+- Client report format: Deliver a one-page teaser with very high-level topics, to be sent to the C-suite in advance, plus a more detailed document that elaborates on those topics. (client's words: "a 1 pager with very high level topics")
+- Client report format: The detailed document elaborates on the topics of the one-page teaser. (client's words: "a more detailed document elaborating on those topics")
+- Client directive: Write in plain language for a reader with no cybersecurity knowledge; explain technical terms the first time they appear. (client's words: "I have no knowledge of cybersecurity.")
+
+Apply each format or length requirement only to the deliverable it names. Follow the original request for the exact wording and scope.
+
+Answer requirements from the request. Address each using the cited material and respect the original scope. Distinguish evidence from inferences and assumptions.
+- State what was attacked, when, what was disrupted or exposed, what was disclosed officially, and what remains unknown, with dated sources.
+- Explain in plain language the main kinds of cyber attack that hit airlines and which can stop flights rather than only steal data.
+- Show what a cyber incident costs an airline in operations, money, customers, legal duties and reputation, and which reporting duties apply.
+- Set out which protections and leadership decisions reduce the risk or limit the damage of an airline cyber attack, with the evidence for each and its cost.
+
+Evidence to keep apart:
+- Some sources concern a different referent with the same name (The March 2026 breach and class actions concern Alaska Air Group Federal Credit Union, a separate employee credit union, not the airline, though the findings are used in the airline cyber-cost and legal picture.). Leave them out, and distinguish the terms only where needed.
+
+Early in the report, say what the question's main terms mean and how they are defined or measured, in a sentence or two each, with the source the notes give.
+
+Build first on the strongest sources in the notes: official statistics, peer-reviewed studies and primary documents before commentary. Give each figure with its year and what it measures, and say where the evidence is thin or disputed.
+
+Do not open the report with these notes, and do not mention the research process.

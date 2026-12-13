@@ -1,0 +1,16 @@
+Answer requirements from the request. Address each using the cited material and respect the original scope. Distinguish evidence from inferences and assumptions.
+- Explain what MCP is, why it drew attention in 2025, and how its client-server model differs from direct API calls and from tool calling built into agent frameworks.
+- List the most widely used MCP servers and the agents or applications that use them, each with evidence of use and what it does.
+- Give an ordered path from a first run to a working, secured MCP server, and name the development methods that reduce build time.
+- Name the domains where MCP-connected agents are used, and state with evidence which parts of human workloads they automate fully, which partly, and which still need people.
+- State how widely MCP is likely to be used over the next few years, with the indicators behind that view and the conditions that would change it.
+
+The answer depends on these points, on which the sources disagree. Treat each one where it arises in the report, in at most three sentences, not in a section of its own:
+- The assumption says MCP servers can automate entire human workloads; the findings say the TheAgentCompany authors judge agents not close to automating every task in a workspace, even in well-scoped admin and coding work, and that METR results do not show reliable long-horizon autonomy in general. Give both sides, each with the source the notes cite for it (arxiv.org, en.wikipedia.org), and say which one the report follows and why, or that the evidence does not decide it.
+- One source says the 2026-07-28 MCP spec and the November 2025 spec require remote servers to implement OAuth 2.1 and protected-resource metadata; another quotes the 2025 spec as saying authorization is OPTIONAL and says the protocol leaves authentication to the implementer. Give both sides, each with the source the notes cite for it (labs.cloudsecurityalliance.org, ssojet.com, devtoolhub.com, mcp.directory, blog.modelcontextprotocol.io, arxiv.org), and say which one the report follows and why, or that the evidence does not decide it.
+
+Early in the report, say what the question's main terms mean and how they are defined or measured, in a sentence or two each, with the source the notes give.
+
+Build first on the strongest sources in the notes: official statistics, peer-reviewed studies and primary documents before commentary. Give each figure with its year and what it measures, and say where the evidence is thin or disputed.
+
+Do not open the report with these notes, and do not mention the research process.

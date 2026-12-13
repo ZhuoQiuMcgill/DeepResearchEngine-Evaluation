@@ -1,0 +1,23 @@
+Follow the client's directives:
+- Client scope limit: Synthesize insights across physics, computer science, neuroscience and economics. (client's words: "Synthesizing insights from physics, computer science, neuroscience, and economics")
+- Client directive: The answer must explore the listed key questions and determine whether energy is an engineering challenge or an existential limit. (client's words: "determine if energy is merely a major engineering challenge or an existential limit on creating superintelligent machines.")
+
+Answer requirements from the request. Address each using the cited material and respect the original scope. Distinguish evidence from inferences and assumptions.
+- Compare the energy use of current AI systems with the brain in consistent units (power, energy per year, and energy per task), stating the gap in orders of magnitude and its caveats.
+- State which physical bounds on computation and information (such as Landauer, Bremermann, Bekenstein, and the Margolus-Levitin limit) have been applied to intelligence, and by how many orders of magnitude current hardware and the brain sit
+- Explain the mechanisms that make neural networks energy-intensive (such as data movement, numerical precision, dense operations and training methods), and judge whether neuromorphic hardware closes the gap with the brain.
+- Determine whether faster or more capable AI must cost disproportionately more energy, and how the resulting costs of power, hardware and capital could limit who can build AGI and what the economic evidence shows about concentration.
+- Weigh the evidence on whether energy and thermodynamics pose a binding limit on AGI or superintelligence, or a solvable engineering problem, and state which conclusion depends on which assumption about time horizon and definition of AGI.
+
+The question was read as: Assess whether the laws of thermodynamics and the related physical and economic limits on energy use constrain Artificial General Intelligence, by comparing the energy use of current AI systems with the brain, examining thermodynamic bounds on information processing, the causes of neural networks' energy use and whether neuromorphic computing can reduce it, any speed-energy trade-offs, and how energy costs could concentrate AGI development, and concluding whether energy is mainly an engineering challenge or an existential limit on superintelligent machines.
+
+The answer depends on these points, on which the sources disagree. Treat each one where it arises in the report, in at most three sentences, not in a section of its own:
+- One study says raising batch size raises latency while cutting energy per token 3–5×; another says batching cut both energy per token and latency per request by up to 87%. Give both sides, each with the source the notes cite for it (ml.energy, arxiv.org), and say which one the report follows and why, or that the evidence does not decide it.
+- A 2024 Landauer-bound review says the bound is experimentally confirmed and tight in the reversible limit; another preprint says the Landauer energy bound can be lowered exponentially in a non-equilibrium setting and that erasure may have zero average cost. Give both sides, each with the source the notes cite for it (researchgate.net, arxiv.org), and say which one the report follows and why, or that the evidence does not decide it.
+- One side says spike-based (neuromorphic) hardware is 14–16 times more energy-efficient than conventional hardware for large networks; the other says pruned SNNs use 1.61 times more energy than pruned ANNs and most rate-coded SNNs are not more efficient. Give both sides, each with the source the notes cite for it (sciencedaily.com, humanbrainproject.eu, arxiv.org, dl.acm.org, researchgate.net, cea.hal.science), and say which one the report follows and why, or that the evidence does not decide it.
+
+Early in the report, say what the question's main terms mean and how they are defined or measured, in a sentence or two each, with the source the notes give.
+
+Build first on the strongest sources in the notes: official statistics, peer-reviewed studies and primary documents before commentary. Give each figure with its year and what it measures, and say where the evidence is thin or disputed.
+
+Do not open the report with these notes, and do not mention the research process.
