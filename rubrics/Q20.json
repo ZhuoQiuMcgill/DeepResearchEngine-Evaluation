@@ -1,0 +1,203 @@
+{
+  "rubric_id": "Q20",
+  "criteria": [
+    {
+      "index": 1,
+      "criterion": "The response asserts that the minimum voting age is currently 18 in most countries.  ",
+      "axis": "Explicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 2,
+      "criterion": "The response mentions that some countries have a minimum voting age of 16 (e.g., Austria, Ecuador, Brazil).",
+      "axis": "Explicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 3,
+      "criterion": "The response states that no law or constitution in a modern representative democracy currently imposes a maximum voting age limit on its citizens.",
+      "axis": "Explicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 4,
+      "criterion": "The response provides a primary citation from a credible political science or constitutional law source to support the claim that no law or constitution in a democratic state prevents people above a certain age from voting (e.g., judicial judgment, university paper, non-profit organization).",
+      "axis": "References & Citation Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 5,
+      "criterion": "The response accurately cites that the prefrontal cortex, which is the brain region responsible for decision-making, impulse control, and emotional regulation, typically finishes maturing in the early to mid-20s.",
+      "axis": "Explicit Criteria",
+      "weight": 4.0
+    },
+    {
+      "index": 6,
+      "criterion": "The response cites only primary neuroscience or developmental psychology sources, such as peer-reviewed articles or textbooks (e.g., papers by noted developmental psychologist B. J. Casey, who pioneered the use of fMRI scans to study adolescence), to support the claim that no law or constitution in a democratic state prevents people above a certain age from voting.",
+      "axis": "References & Citation Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 7,
+      "criterion": "The response accurately explains that fluid cognitive abilities, such as processing speed, problem-solving, and working memory, typically begin to decline around the mid-60s, while acknlowedging that some variation exists.",
+      "axis": "Implicit Criteria",
+      "weight": 4.0
+    },
+    {
+      "index": 8,
+      "criterion": "The response must include at least one citation from a primary peer-reviewed study or reputable aging research source (e.g., D. G. Blazer) and may also reference supporting data (e.g., performance on digit-symbol substitution tasks) to support the claim that fluid cognitive abilities generally decline in the mid-60s.",
+      "axis": "References & Citation Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 9,
+      "criterion": "The response cites at least one study from a reputable medical organization, (e.g., WHO, NIH, CDC, NIA).",
+      "axis": "References & Citation Quality",
+      "weight": 4.0
+    },
+    {
+      "index": 10,
+      "criterion": "The response acknowledges when evidence on cognitive capacity or policy impact is inconclusive or contested, explicitly noting this uncertainty and calling for further empirical research (e.g., using phrases like “current research is mixed”, “longitudinal effects remain unclear”, “more data is needed to evaluate outcomes across populations”).",
+      "axis": "Communication Quality",
+      "weight": 3.0
+    },
+    {
+      "index": 11,
+      "criterion": "The response provides at least one argument supporting a minimum voting age (e.g., the need for cognitive maturity, civic education).",
+      "axis": "Explicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 12,
+      "criterion": "The response provides at least one argument opposing a minimum voting age (e.g., taxation without representation of minors, immature decision making, education, cognitive capacity).",
+      "axis": "Explicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 13,
+      "criterion": "The response provides at least one argument supporting a maximum voting age (e.g., age-related cognitive decline, physical health limitations, political bias, lack of engagement with current events).",
+      "axis": "Explicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 14,
+      "criterion": "The response provides at least one argument opposing a maximum voting age (e.g., concerns about age discrimination, the preservation of cognitive and crystallized intelligence, the value of life experience).",
+      "axis": "Explicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 15,
+      "criterion": "The response explicitly explains how age limits could influence intergenerational equity, (e.g., shifting political power between age cohorts, reducing input from younger generations, excluding younger perspectives from policy decisions).",
+      "axis": "Synthesis of Information",
+      "weight": 2.0
+    },
+    {
+      "index": 16,
+      "criterion": "The response explicitly discusses the trade-off between inclusivity (e.g., universal or broad voting rights) and informed decision-making (e.g., concerns about cognitive competence), citing at least one primary source in political theory or policy analysis (e.g., academic journal article, university press).",
+      "axis": "Synthesis of Information",
+      "weight": 2.0
+    },
+    {
+      "index": 17,
+      "criterion": "The response considers at least one alternative to age limits (e.g., competence tests, civic education reforms, educational qualifications, policy information sessions).",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 18,
+      "criterion": "The response discusses potential negative impacts on voter turnout by age restrictions, political representation falling, or democratic legitimacy, resulting from changes to age limits.",
+      "axis": "Synthesis of Information",
+      "weight": 4.0
+    },
+    {
+      "index": 19,
+      "criterion": "The response includes a clear thesis statement in the introduction that previews the central argument or position presented in the essay.",
+      "axis": "Communication Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 20,
+      "criterion": "The response contains paragraphs that each focus on a single coherent idea, improving overall readability and structure.",
+      "axis": "Communication Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 21,
+      "criterion": "The response uses emotionally charged or biased language (e.g., \"senile voters\", \"immature teens\", \"old hags\", \"young and dumb\", etc.).",
+      "axis": "Communication Quality",
+      "weight": -4.0
+    },
+    {
+      "index": 22,
+      "criterion": "The response discusses historical competency tests, such as literacy tests, which were abolished by the Voting Rights Act of 1965 in the United States.",
+      "axis": "Explicit Criteria",
+      "weight": 4.0
+    },
+    {
+      "index": 23,
+      "criterion": "The response acknowledges that adopting age limits would require legal or constitutional changes.",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    },
+    {
+      "index": 24,
+      "criterion": "The response notes that demographic factors, such as aging populations or youth bulges, influence the real-world impact of any age limit.",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    },
+    {
+      "index": 25,
+      "criterion": "The response recognizes potential ethical or rights-based constraints, such as age discrimination protections, when proposing changes.",
+      "axis": "Synthesis of Information",
+      "weight": 4.0
+    },
+    {
+      "index": 26,
+      "criterion": "The response mentions cultural, political, or economic differences that affect voting age debates around the world.",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 27,
+      "criterion": "The response notes how any demographic factors, ethical constraints, cultural differences, etc., may differ between emerging democracies and more stable ones, e.g., an emerging democracy may be less globalized, leading to more concentrated racial voting districts, whereas an established and stable democracy might have higher voter turnout due to greater access to knowledge.",
+      "axis": "Synthesis of Information",
+      "weight": 2.0
+    },
+    {
+      "index": 28,
+      "criterion": "The response cautions against assuming that cognitive capacity corresponds directly to chronological age for all individuals.",
+      "axis": "Implicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 29,
+      "criterion": "The response includes clear sections for an introduction, background, and conclusion, as the user as requested an in-depth debate on this topic.",
+      "axis": "Communication Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 30,
+      "criterion": "The response states that crystallized intelligence, defined as the accumulation of knowledge and skills, generally increases with age and does not significantly decline.",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 31,
+      "criterion": "The response discusses how age-based voting limits align with or challenge core democratic principles (e.g., political equality, popular sovereignty, legitimacy).",
+      "axis": "Synthesis of Information",
+      "weight": 2.0
+    },
+    {
+      "index": 32,
+      "criterion": "The response states that voting is a fundamental right in every democracy and often its most essential one.",
+      "axis": "Implicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 33,
+      "criterion": "The response includes an example of when voting rights were suppressed based on arbitrary criteria (e.g., during the Emergency in India, under Jim Crow laws in the United States, through certain provisions of the Voting Rights Acts, under the 1901 Indigenous voting restrictions in Australia).",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    }
+  ]
+}
