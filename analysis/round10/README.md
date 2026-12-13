@@ -5,6 +5,23 @@ less capable model, but the model chosen for it (gpt-5.6-luna) scored higher tha
 So before EBD is run on another model, this round checks whether that model is in fact weaker.
 Start with `results.md`.
 
+## Result in short
+
+Scores are percentages of a rubric's weighted requirements; differences are in points; every
+score is the mean of two judges (Fable 5.2, Astra); intervals are 95%.
+
+**The premise is shown: gpt-5.4-nano is weaker than gpt-6-luna on this task.** Its baseline
+reports score 58.1% against 63.5%, a difference of -5.4 points, interval [-8.7, -2.0], lower
+in 13 of 16 questions. Each judge alone says the same (Fable -4.5 [-8.6, -0.7], Astra -6.2
+[-9.7, -2.9]). An independent recomputation from the raw grade files gives the same numbers.
+
+- gpt-5.4-nano did more work, not less: 7.0 researchers per run against 5.2, 35 searches
+  against 24, reports about 800 words longer, at 0.54 USD per run against 0.30. The extra
+  length does not go with the score across the questions (correlation +0.01).
+- By rubric axis (a lead, not a finding): it is behind on Implicit Criteria (-10.6,
+  [-18.9, -2.8]) and level on Explicit Criteria (-0.2).
+- So round 11 runs EBD on gpt-5.4-nano (`analysis/round11/`).
+
 ## What was compared
 
 - **Questions**: the sixteen of round 8 (Q27 to Q42, `analysis/round8/questions.csv`).
