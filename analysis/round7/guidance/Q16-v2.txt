@@ -1,0 +1,23 @@
+Follow the client's directives:
+- Client scope limit: Explain and compare at least two ethical frameworks addressing duties to future people (for example utilitarianism, deontology, contractualism). (client's words: "explain and compare at least two ethical frameworks (eg utilitarianism, deontology, contractualism) that address duties to future people")
+- Client scope limit: Discuss the non-identity problem and its implications for climate ethics. (client's words: "discuss the concept of non-identity problem and its implications for climate ethics")
+- Client scope limit: Evaluate real-world policies (for example carbon taxes, intergenerational equity acts) that try to codify long-term responsibility. (client's words: "evaluate real-world policies (eg carbon taxes, intergenerational equity acts) that try to codify long-term responsibility")
+- Client scope limit: Address possible counterarguments, for example claims about discounting the future or epistemic uncertainty. (client's words: "address possible counterarguments, like claims about discounting the future or epistemic uncertainty")
+
+Answer requirements from the request. Address each using the cited material and respect the original scope. Distinguish evidence from inferences and assumptions.
+- Compare at least two frameworks by what each says we owe future people and how much present change each implies.
+- Explain why the non-identity problem arises for climate policy and whether it weakens or leaves intact duties to future people.
+- Evaluate how well named real-world policies codify long-term responsibility, with evidence of what they achieved and where they fall short.
+- Assess whether discounting and uncertainty reduce or change the case for present sacrifice, and by how much.
+- State, with sourced figures, how far emissions must fall and what share of that personal and household choices can supply, compared with system-level change.
+
+The answer depends on these points, on which the sources disagree. Treat each one where it arises in the report, in at most three sentences, not in a section of its own:
+- One side says British Columbia's carbon tax cut emissions by an estimated 5–15% and cut manufacturing emissions by 4%; the other says the tax did not significantly reduce aggregate CO2, and a synthetic-control study found CO2 and gasoline use rose relative to the counterfactual. Give both sides, each with the source the notes cite for it (sciencedirect.com, pmc.ncbi.nlm.nih.gov, progress.org, closup.umich.edu), and say which one the report follows and why, or that the evidence does not decide it.
+- One source says individual emissions do cause climate harm, contrary to the No Difference claim, reading Broome's analysis that way; another says individual emissions are unlikely to change identities significantly and their individual harm is not significant. Give both sides, each with the source the notes cite for it (peasoup.deptcpanel.princeton.edu, ora.ox.ac.uk), and say which one the report follows and why, or that the evidence does not decide it.
+- One source says Finland's Committee for the Future issues reports containing resolutions with binding requirements for the government; another says the committee's role is advisory and it does not scrutinise legislation. Give both sides, each with the source the notes cite for it (ipu.org, fdsd.org), and say which one the report follows and why, or that the evidence does not decide it.
+
+Early in the report, say what the question's main terms mean and how they are defined or measured, in a sentence or two each, with the source the notes give.
+
+Build first on the strongest sources in the notes: official statistics, peer-reviewed studies and primary documents before commentary. Give each figure with its year and what it measures, and say where the evidence is thin or disputed.
+
+Do not open the report with these notes, and do not mention the research process.

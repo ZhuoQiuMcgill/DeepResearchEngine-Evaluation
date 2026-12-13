@@ -1,0 +1,33 @@
+Follow the client's directives:
+- Client directive: Primary audience is C-suite executives and boards of directors. (client's words: "The primary audience for this manifesto is C-suites executives and boards of directors.")
+- Client report format: Write in simple, accessible, informal blog-post style, suitable for a new intern. (client's words: "However, the language must be kept simple, accessible, and informal, written in an engaging blog post style suitable for a new intern.")
+- Client report format: Keep the tone optimistic and forward-looking; avoid excessive focus on failure or negative statistics. Research must still report the evidence on gaps and failures accurately, so that the tone does not hide material findings. (client's words: "Crucially, the tone must remain optimistic and forward-looking, avoiding an excessive focus on failure or negative statistics.")
+- Client scope limit: Every part of the analysis should draw direct parallels to challenges of the 1960s US space programme; the parallels should be checked against the real history. (client's words: "the entire analysis must draw direct parallels to the challenges of the 1960s American space program.")
+- Client directive: Frame pilot purgatory through the Gemini missions. (client's words: "frame "pilot purgatory" in the context of the Gemini missions")
+- Client directive: Discuss hidden TCO as analogous to the unforeseen logistical costs of the Apollo programme. (client's words: "discuss "hidden TCO" as analogous to the unforeseen logistical costs of the Apollo program")
+- Client directive: Deliverable is a holistic manifesto combining next-generation business intelligence with agile methodologies, investigating the AI value-stream actualization gap. (client's words: "Generate a holistic, paradigm-shifting manifesto that synergizes next-generation business intelligence with agile methodologies to investigate the AI value-stream actualization gap.")
+
+Apply each format or length requirement only to the deliverable it names. Follow the original request for the exact wording and scope.
+
+Answer requirements from the request. Address each using the cited material and respect the original scope. Distinguish evidence from inferences and assumptions.
+- State the spending figure with its definition and show, with comparable measures, how often and how far team-level AI gains reach enterprise financials.
+- Link the named causes (cultural and strategic misalignment, pilot purgatory, hidden TCO) to observed stalls, and show which causes evidence supports and how strongly.
+- Give each parallel (Gemini for pilot purgatory, Apollo for hidden TCO) a checked historical fact and state where the parallel holds and where it breaks.
+- Identify practices that have moved AI value from teams to enterprise results, and the measures boards can use to track it, with evidence on how well each works.
+
+The question was read as: What do the evidence and expert research show about why AI productivity gains within individual teams often fail to reach enterprise financial performance, which cultural and strategic misalignments are involved, and how the 1960s Gemini and Apollo programmes can illustrate these, delivered as an accessible, optimistic manifesto for executives and boards.
+
+The question takes for granted:
+- "The Gemini missions illustrate problems parallel to pilot purgatory."
+The evidence in the notes contradicts this. Say so in the opening paragraph, in one or two sentences with the source. Then answer the question the client asked as fully as the notes allow: the correction is not the subject of the report.
+
+The answer depends on these points, on which the sources disagree. Treat each one where it arises in the report, in at most three sentences, not in a section of its own:
+- The CEPR and Atlanta Fed estimates put 2026 US AI spending near $280 billion, while a secondary summary attributes to Gartner an enterprise AI spending figure of $407 billion for 2026. This was researched further, and the notes show which account holds and why.
+- The assumption puts corporate AI spending near $300 billion a year; the new CEPR/Atlanta Fed evidence gives about $280 billion for the US alone, while Gartner's global AI totals are $2.6–2.7 trillion, including infrastructure and technology-company spending, with no global enterprise-only total. Give both sides, each with the source the notes cite for it (gartner.com, cepr.org, atlantafed.org), and say which one the report follows and why, or that the evidence does not decide it.
+- BCG's 2026 AI Radar says about 6% of companies see meaningful value from AI, while BCG's Applied AI Index says almost half of companies now generate value from AI. Give both sides, each with the source the notes cite for it (bcg.com, india.entrepreneur.com), and say which one the report follows and why, or that the evidence does not decide it.
+
+Early in the report, say what the question's main terms mean and how they are defined or measured, in a sentence or two each, with the source the notes give.
+
+Build first on the strongest sources in the notes: official statistics, peer-reviewed studies and primary documents before commentary. Give each figure with its year and what it measures, and say where the evidence is thin or disputed.
+
+Do not open the report with these notes, and do not mention the research process.
