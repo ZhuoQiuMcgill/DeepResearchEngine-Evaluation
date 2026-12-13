@@ -1,0 +1,17 @@
+{
+  "branch": "r5-codex",
+  "tool": "Codex",
+  "coordinator_model": "GPT-6 (exact variant unknown)",
+  "subagent_model": "GPT-6 (exact variant unknown)",
+  "subagents_used": true,
+  "started_utc": "2026-12-12T19:52:29Z",
+  "finished_utc": "2026-12-12T20:40:55Z",
+  "regraded": [
+    "P14 report R53e73004 criterion 1",
+    "P14 report R53e73004 criterion 23",
+    "P17 report Rc61a63b4 criterion 7",
+    "P17 report Rc61a63b4 criterion 28",
+    "P17 report R856870bf criterion 14"
+  ],
+  "notes": "One session. The start time is the first recorded UTC timestamp. Each pair had a fresh grader, and two fresh graders revisited the five listed judgments. Windows denied the Python validator process and shell approval was unavailable. The finish time records the independent check against the validation rules in tools/validate.py. All 1,748 judgments across 32 pairs passed the checks for fields, completeness, scores, confidence and evidence quotes. Four grading warnings were retained."
+}
