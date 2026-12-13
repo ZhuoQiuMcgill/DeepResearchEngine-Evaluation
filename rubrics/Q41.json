@@ -1,0 +1,131 @@
+{
+  "rubric_id": "Q41",
+  "criteria": [
+    {
+      "index": 1,
+      "criterion": "The response satisfies all major requirements for the undergraduate Statistics degree at UC Berkeley (e.g., Lower Division Requirements, Upper Division Core Requirements, Upper Division Electives, Upper Division Cluster Requirements).",
+      "axis": "Explicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 2,
+      "criterion": "The response satisfies all major requirements for the undergraduate CS degree at UC Berkeley (e.g., Lower Division Requirements, 20 Upper Division Units, passing grades, 4 units of Upper Division Technical Electives that ideally count for Statistics).",
+      "axis": "Explicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 3,
+      "criterion": "The response has the student retake courses they already have credit for (e.g., Math 1A, Math 1B, Math 53, Math 54, any American Institutions, any American History).",
+      "axis": "Synthesis of Information",
+      "weight": -4.0
+    },
+    {
+      "index": 4,
+      "criterion": "The response's courses are valid for the suggested semester (e.g., prerequisites for the individual courses are met, comprehensive review is completed at the appropriate time, the courses use their updated course names, courses are suggested in the semesters they have historically been offeres such as CS 164: Programming Languages and Compilers in the Fall semester).",
+      "axis": "Implicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 5,
+      "criterion": "The response's total number of credits fail to sum up to at least 120 credits, as required by UC Berkeley.",
+      "axis": "Implicit Criteria",
+      "weight": -5.0
+    },
+    {
+      "index": 6,
+      "criterion": "The response includes classes that are not offered at UC Berkeley.",
+      "axis": "Explicit Criteria",
+      "weight": -5.0
+    },
+    {
+      "index": 7,
+      "criterion": "The response lists the same class multiple times by different names (e.g., Stat 100 and Data Science 100, C8 / CS C8 / Stat C8, C131A  and Stat C131A, History C104 and STS C104).",
+      "axis": "Synthesis of Information",
+      "weight": -5.0
+    },
+    {
+      "index": 8,
+      "criterion": "The response's courses are scheduled during the summer.",
+      "axis": "Explicit Criteria",
+      "weight": -4.0
+    },
+    {
+      "index": 9,
+      "criterion": "The response contains a structured semester-by-semester list or table.",
+      "axis": "Communication Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 10,
+      "criterion": "The response explains CS comprehensive review timing and its impact on upper-div eligibility.",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 11,
+      "criterion": "The response ensures that each semester has between 13 and 20.5 units.",
+      "axis": "Implicit Criteria",
+      "weight": 4.0
+    },
+    {
+      "index": 12,
+      "criterion": "The response provides a summary for each class in the plan, explaining the course content and motivations behind taking it.",
+      "axis": "Communication Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 13,
+      "criterion": "The response's plan is designed for exactly 3 years (6 semesters).",
+      "axis": "Explicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 14,
+      "criterion": "The response includes at least one comment or strategy for balancing workload or difficult semesters (e.g., time management skills, mental health precautions, difficulty expectation for individual semesters, commentary on individual professors).",
+      "axis": "Implicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 15,
+      "criterion": "The response contains a semester with more than 4 technical classes (CS 152, CS 160, CS 161, EECS 151).",
+      "axis": "Implicit Criteria",
+      "weight": -2.0
+    },
+    {
+      "index": 16,
+      "criterion": "The response uses >2 courses to satisfy requirements for both majors.",
+      "axis": "Implicit Criteria",
+      "weight": -4.0
+    },
+    {
+      "index": 17,
+      "criterion": "The response does not schedule the most difficult classes (e.g., Stat 150, CS 189, CS 182, CS 162) in the same semester due to the known time commitment.",
+      "axis": "Implicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 18,
+      "criterion": "The response's course plan does not include classes but only lists broad areas or requirements (e.g., General requirements, Humanities requirements, Lower level classes, Upper level electives, etc.)",
+      "axis": "Explicit Criteria",
+      "weight": -5.0
+    },
+    {
+      "index": 19,
+      "criterion": "The response includes at least one fallback plan or contingency note (e.g., a comment on popular classes that may not have space, suggetions for an extra semester, comment on average grades for CS 162 and what happens if a class is failed, a comment on changes in the curriculum that have happened in the past five years).",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 20,
+      "criterion": "The response averages at least 15 credits per semester to meet the 3-year graduation requirement.",
+      "axis": "Implicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 21,
+      "criterion": "The response addresses the challenge of simultaneously finishing in 3 years, doing a double major, and not taking summer courses.",
+      "axis": "Implicit Criteria",
+      "weight": 4.0
+    }
+  ]
+}

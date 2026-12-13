@@ -1,0 +1,17 @@
+rubric_id,sample_id,domain,conceptual_breadth,logical_nesting,exploration,criteria,positive_weight_sum,negative_criteria
+Q27,683a58c9a7e7fe4e76958499,Historical Analysis,Moderate,Deep,High,25,69.0,2
+Q28,683a58c9a7e7fe4e7695849b,STEM,Moderate,Deep,High,22,81.0,2
+Q29,684397d188c1deceb49af316,Current Events,Simple,Intermediate,Medium,24,74.0,3
+Q30,684397d188c1deceb49af31d,Historical Analysis,Moderate,Intermediate,Medium,32,76.0,4
+Q31,684397d188c1deceb49af32d,Hypotheticals & Philosophy,Moderate,Deep,High,26,52.0,6
+Q32,6847465956a0f6376a605367,Historical Analysis,Moderate,Deep,Medium,26,56.0,3
+Q33,6847465956a0f6376a605378,Other,Moderate,Deep,Medium,22,78.0,2
+Q34,6847465956a0f6376a605383,Hypotheticals & Philosophy,Moderate,Deep,Medium,43,80.0,13
+Q35,6847465956a0f6376a605391,Business Planning & Research,Simple,Intermediate,Medium,25,85.0,4
+Q36,6847465956a0f6376a6053a7,Historical Analysis,Moderate,Intermediate,Medium,40,121.0,0
+Q37,6847465956a0f6376a6053b5,Historical Analysis,Moderate,Intermediate,Medium,25,60.0,2
+Q38,6847465956a0f6376a6053c9,Technical Documentation,Moderate,Deep,Medium,29,74.0,3
+Q39,6847465956a0f6376a6053f5,Other,Moderate,Deep,Medium,22,55.0,2
+Q40,6847465956a0f6376a60548a,AI & ML,Moderate,Intermediate,Medium,21,64.0,2
+Q41,6847465956a0f6376a6054a9,Business Planning & Research,Moderate,Intermediate,Medium,21,44.0,8
+Q42,6847465956a0f6376a6054cd,Technical Documentation,Moderate,Deep,Medium,21,72.0,2
