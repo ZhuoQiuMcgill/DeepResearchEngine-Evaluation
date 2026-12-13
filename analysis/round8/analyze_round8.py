@@ -38,7 +38,10 @@ pipeline a report's score moved by about 7 points on average in the earlier roun
 two judges; the result says how the whole EBD of 1e36265 compares with the baseline and
 cannot say which of V1, V2 or V3 causes a difference.
 
-This script was written before any grade of this round existed. It also writes
+This script was written before any grade of this round existed. Added on 2026-12-13 after the
+grades were in, without touching the claim, its interval or its verdict: the points that the
+negative criteria cost each pipeline (the check itself is the preset one), a note on the model
+name in Astra's meta file, and one limit about how graders read a few criteria. It also writes
 out/criteria.csv (every criterion and model with the mean verdict of the two judges for the
 baseline and for EBD) for whoever changes EBD next.
 """
@@ -221,6 +224,11 @@ def main():
     neg = summarize([statistics.mean(x) for x in neg_q.values()])
     one_criterion = statistics.mean(1 / sum(1 for c in rubrics[q].values() if c["weight"] > 0) for q in QS)
 
+    def negative_cost(rid, q):
+        """Points of the score that the negative criteria take from a report."""
+        return sum(-c["weight"] * verdict(rid, i) for i, c in rubrics[q].items() if c["weight"] < 0) / sum(c["weight"] for c in rubrics[q].values() if c["weight"] > 0)
+    neg_cost = {p: statistics.mean(negative_cost(run[(q, m, p)]["report_id"], q) for q in QS for m, _ in MODELS) for p in ("ebd", "baseline")}
+
     def avg(rs, k):
         vals = [float(r[k]) for r in rs if r[k] != ""]
         return statistics.mean(vals) if vals else None
@@ -261,7 +269,9 @@ def main():
            f"- Pairs EBD wins by {100 * BIG:.0f} points or more: {len(won)}" + (" (" + ", ".join(f"{r['rubric_id']} {r['model']} {pt(r['diff'])}" for r in won) + ")" if won else "") + ".",
            f"- Criteria with a negative weight (mean verdict, higher is worse): {statistics.mean(r['negative_ebd'] for r in negs):.3f} for EBD, "
            f"{statistics.mean(r['negative_base'] for r in negs):.3f} for the baseline; difference {neg['diff']:+.3f}, interval [{neg['ci'][0]:+.3f}, {neg['ci'][1]:+.3f}] over "
-           f"{neg['n']} questions: " + ("worse for EBD." if neg["ci"][0] > 0 else "better for EBD." if neg["ci"][1] < 0 else "no difference shown."), ""]
+           f"{neg['n']} questions: " + ("worse for EBD." if neg["ci"][0] > 0 else "better for EBD." if neg["ci"][1] < 0 else "no difference shown.")
+           + f" In score terms the negative criteria take {100 * neg_cost['ebd']:.1f} points from an EBD report and {100 * neg_cost['baseline']:.1f} from a baseline report on average; "
+           "that is already inside the scores above.", ""]
 
     # 2. By question.
     md += ["## 2. By question", "",
@@ -366,7 +376,9 @@ def main():
         if m:
             md.append(f"- {label}: coordinator \"{m.get('coordinator_model', '')}\", subagents \"{m.get('subagent_model', '')}\", "
                       f"{len(m.get('regraded') or [])} gradings graded again.")
-    md.append("")
+    md += ["", "Astra's meta file gives its model as \"GPT-6\"; the run was started with `-m gpt-6.2-astra` and reasoning effort high, and the tool's log header shows "
+           "that model. In this round Astra opened its pull request itself, from a temporary checkout; the coordinating session checked that the pushed files are "
+           "the ones the base validator accepted (32 of 32 pairs, 0 errors).", ""]
 
     md += ["## 8. Read with these limits", "",
            "- One run per cell. Between two runs of the same unchanged pipeline a report's score moved by about 7 points on average in the earlier "
@@ -377,6 +389,9 @@ def main():
            "steps on the questions of round 5.",
            "- The sixteen questions are a random draw from the unused ones: fourteen labelled breadth Moderate and two Simple (no unused question is "
            "labelled High), five of them from Historical Analysis.",
+           "- The two pairs of a question (one per model) were graded by two different graders of each judge. On a few criteria the two read the criterion "
+           "differently (`judgments/r8-claude-code/_meta.json` lists the ones its graders reported). Inside a pair both reports get the same reading, so a "
+           "pair's difference is not affected; the two models' scores on such a criterion are not on the same footing.",
            "- The judges graded correctness only against the rubric and the report itself and did not open links.", ""]
     (HERE / "results.md").write_text("\n".join(md), encoding="utf-8", newline="\n")
 
@@ -384,7 +399,7 @@ def main():
     json.dump({"claim": {"verdict": v, **plain(claim)}, "by_model": {m: plain(by_model[m]) for m, _ in MODELS},
                "declined": [(r["rubric_id"], r["model"]) for r in declined], "without_declined": plain(eq_kept),
                "lost_by_10": [(r["rubric_id"], r["model"]) for r in lost], "won_by_10": [(r["rubric_id"], r["model"]) for r in won],
-               "negative_criteria": plain(neg), "slices": slices, "report_2_advantage": place_effect, "coverage": plain(cov),
+               "negative_criteria": plain(neg), "negative_criteria_cost_points": neg_cost, "slices": slices, "report_2_advantage": place_effect, "coverage": plain(cov),
                "per_question": per_q, "axis_rows": axis_rows, "agreement": agree, "judges_same_direction": same_sign,
                "criteria_counts": {"criteria": len(crit), "behind_single": one_b, "ahead_single": one_a, "behind_both_models": len(behind), "ahead_both_models": len(ahead)},
                "cost_usd": {"all": sum(float(r["cost_usd"]) for r in runs), "ebd": sum(float(r["cost_usd"]) for r in sel(pipeline="ebd")), "baseline": sum(float(r["cost_usd"]) for r in sel(pipeline="baseline"))},

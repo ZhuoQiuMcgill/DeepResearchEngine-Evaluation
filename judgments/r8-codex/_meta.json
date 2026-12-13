@@ -1,0 +1,14 @@
+{
+  "branch": "r8-codex",
+  "tool": "Codex",
+  "coordinator_model": "GPT-6",
+  "subagent_model": "GPT-6",
+  "subagents_used": true,
+  "started_utc": "2026-12-13T02:21:00Z",
+  "finished_utc": "2026-12-13T02:52:31Z",
+  "regraded": [
+    "P04 report Rb30f3fbd criterion 7",
+    "P25 report R1d374566 criterion 9"
+  ],
+  "notes": "Completed in one session. Start time is approximate to the minute. Each pair had its own fresh grader. Two additional fresh graders reviewed the individual entries flagged for unmatched quotations. GPT-6 was the most specific model version available."
+}

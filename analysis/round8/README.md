@@ -5,6 +5,23 @@ This folder is the record of the direct test: does the changed EBD (engine branc
 nobody looked at while it was changed? It is written for whoever changes EBD next. Start
 with `results.md`.
 
+## Result in short
+
+- **The claim is not confirmed.** Over the sixteen questions EBD scores 62.2% and the baseline
+  60.6%: +1.6 points, 95% interval [-0.7, +3.9], higher on 9 questions and lower on 7.
+- By model: Haiku +3.4 points [-0.0, +7.1] (10 pairs higher, 6 lower); Luna -0.1 [-2.5, +2.5]
+  (7 higher, 9 lower).
+- No EBD run declined a request. EBD loses no pair by 10 points or more and wins two by that
+  much (Q41 on Haiku, Q39 on Luna).
+- The preset check on criteria with a negative weight goes against EBD: mean verdict 0.190
+  against 0.130, interval of the difference [+0.007, +0.121]. In score terms that is 3.6 points
+  taken from an EBD report against 2.9 from a baseline report.
+- EBD costs more: on Haiku 7.0 researchers against 4.8, 0.75 USD against 0.50 and 479 s against
+  186 s per run; on Luna 5.6 against 5.2, 0.37 USD against 0.30 and 290 s against 189 s.
+- Leads, none of them named before grading: Communication Quality is lower for EBD on both
+  models (-7.9 points, interval [-20.2, +3.9]); Implicit Criteria is higher (+4.6, [-0.6, +9.4]).
+  `results.md` section 6 lists the criteria that go the same way on both models.
+
 ## What was compared
 
 - **Questions**: sixteen (Q27 to Q42), drawn once at random with seed 691 from the 46
