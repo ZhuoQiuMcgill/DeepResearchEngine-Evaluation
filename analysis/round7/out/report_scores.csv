@@ -1,0 +1,65 @@
+report_id,pair_id,rubric_id,group,version,judge,total,Explicit Criteria,Implicit Criteria,Synthesis of Information,Instruction Following,Communication Quality,References & Citation Quality
+Rfb4ed3c0,P01,Q23,broad,v2,Fable 5.2,0.5128,0.4286,0.0,0.5303,0.9,,
+Rfb4ed3c0,P01,Q23,broad,v2,Astra,0.5385,0.4286,0.0,0.5455,1.0,,
+R214cc21f,P01,Q23,broad,v3,Fable 5.2,0.4936,0.4821,0.0,0.4394,0.9,,
+R214cc21f,P01,Q23,broad,v3,Astra,0.5256,0.4821,0.0,0.4697,1.0,,
+R2b75f682,P02,Q11,broad,v2,Fable 5.2,0.7438,0.7727,0.7955,,,0.6,0.5
+R2b75f682,P02,Q11,broad,v2,Astra,0.8562,0.8295,0.9318,,,0.75,1.0
+Rddded9ba,P02,Q11,broad,v3,Fable 5.2,0.7875,0.8295,0.8409,,,0.6,0.5
+Rddded9ba,P02,Q11,broad,v3,Astra,0.8875,0.8864,0.9318,,,0.75,1.0
+R239d3907,P03,Q25,comparison,v2,Fable 5.2,0.8291,1.0,0.7885,0.8333,1.0,0.5,
+R239d3907,P03,Q25,comparison,v2,Astra,0.8101,1.0,0.7308,0.8333,1.0,0.5,
+R8ff72760,P03,Q25,comparison,v3,Fable 5.2,0.8228,1.0,0.8462,0.8333,1.0,0.1,
+R8ff72760,P03,Q25,comparison,v3,Astra,0.8038,1.0,0.7885,0.8333,1.0,0.1,
+R45fe5038,P04,Q12,broad,v2,Fable 5.2,0.8163,1.0,0.6471,,1.0,1.0,0.0
+R45fe5038,P04,Q12,broad,v2,Astra,0.8265,1.0,0.7941,,1.0,1.0,-0.6667
+R3b21c72c,P04,Q12,broad,v3,Fable 5.2,0.7551,1.0,0.4706,,1.0,1.0,0.0
+R3b21c72c,P04,Q12,broad,v3,Astra,0.7857,1.0,0.5588,,1.0,1.0,0.0
+Rcc0bed64,P05,Q19,comparison,v2,Fable 5.2,0.6357,0.8611,0.6786,0.0,0.4,0.5476,1.0
+Rcc0bed64,P05,Q19,comparison,v2,Astra,0.6357,0.8889,0.8929,0.0,0.4,0.4762,0.6667
+Rc026eaf9,P05,Q19,comparison,v3,Fable 5.2,0.6214,0.8611,0.6786,0.0,0.4,0.5,1.0
+Rc026eaf9,P05,Q19,comparison,v3,Astra,0.6214,0.8889,0.8929,0.0,0.4,0.4286,0.6667
+Redca5606,P06,Q14,comparison,v2,Fable 5.2,0.6104,0.6818,0.5185,,,0.5,
+Redca5606,P06,Q14,comparison,v2,Astra,0.7078,0.7273,0.7222,,,0.5,
+R76814a0d,P06,Q14,comparison,v3,Fable 5.2,0.6039,0.625,0.5926,,,0.5,
+R76814a0d,P06,Q14,comparison,v3,Astra,0.6623,0.7273,0.5926,,,0.5,
+Rdd21c00c,P07,Q26,comparison,v2,Fable 5.2,0.1161,0.1316,0.0,0.1818,,1.0,0.0
+Rdd21c00c,P07,Q26,comparison,v2,Astra,0.2054,0.3947,0.0,0.1818,,1.0,0.0
+Rf6b0baba,P07,Q26,comparison,v3,Fable 5.2,0.1161,0.1316,0.0,0.1818,,1.0,0.0
+Rf6b0baba,P07,Q26,comparison,v3,Astra,0.2232,0.3947,0.0455,0.1818,,1.0,0.0
+R9c2e89ff,P08,Q13,comparison,v2,Fable 5.2,0.6974,0.875,0.5513,0.6667,1.0,1.0,
+R9c2e89ff,P08,Q13,comparison,v2,Astra,0.7434,1.0,0.6154,0.6667,1.0,0.7,
+Rc1562382,P08,Q13,comparison,v3,Fable 5.2,0.6776,0.875,0.5513,0.6667,0.5,1.0,
+Rc1562382,P08,Q13,comparison,v3,Astra,0.7434,1.0,0.6154,0.7778,0.5,0.8,
+Red2a8f3c,P09,Q22,comparison,v2,Fable 5.2,0.4038,0.8636,0.4167,0.18,1.0,0.625,
+Red2a8f3c,P09,Q22,comparison,v2,Astra,0.4103,0.7273,0.45,0.22,1.0,0.625,
+R1bab5a96,P09,Q22,comparison,v3,Fable 5.2,0.3718,0.8636,0.4167,0.12,1.0,0.5,
+R1bab5a96,P09,Q22,comparison,v3,Astra,0.4487,0.7273,0.5333,0.24,1.0,0.625,
+Re66cbdc1,P10,Q21,broad,v2,Fable 5.2,0.4085,0.2778,0.4194,0.4,1.0,,
+Re66cbdc1,P10,Q21,broad,v2,Astra,0.4085,0.1111,0.4677,0.4,1.0,,
+R32e0f563,P10,Q21,broad,v3,Fable 5.2,0.372,0.2778,0.4194,0.325,1.0,,
+R32e0f563,P10,Q21,broad,v3,Astra,0.4329,0.1111,0.5161,0.4125,1.0,,
+R078b5309,P11,Q16,broad,v2,Fable 5.2,0.5946,0.8654,0.5,-0.625,,,1.0
+R078b5309,P11,Q16,broad,v2,Astra,0.7162,0.9423,0.6667,-0.25,,,1.0
+Rae7bd7c1,P11,Q16,broad,v3,Fable 5.2,0.5811,0.8077,0.5,-0.375,,,1.0
+Rae7bd7c1,P11,Q16,broad,v3,Astra,0.7162,0.9423,0.6667,-0.25,,,1.0
+R4b1716cf,P12,Q24,broad,v2,Fable 5.2,0.3702,0.875,0.2222,0.125,,1.0,
+R4b1716cf,P12,Q24,broad,v2,Astra,0.3029,0.75,0.1508,0.125,,1.0,
+R0eaeca30,P12,Q24,broad,v3,Fable 5.2,0.375,0.875,0.2698,0.125,,0.5,
+R0eaeca30,P12,Q24,broad,v3,Astra,0.3317,0.75,0.1984,0.125,,1.0,
+R05331c31,P13,Q20,comparison,v2,Fable 5.2,0.6167,0.7931,0.3824,0.52,,1.0,0.4
+R05331c31,P13,Q20,comparison,v2,Astra,0.7333,0.7931,0.5294,0.84,,1.0,0.4
+R5f16e84f,P13,Q20,comparison,v3,Fable 5.2,0.65,0.7931,0.3824,0.6,,1.0,0.5
+R5f16e84f,P13,Q20,comparison,v3,Astra,0.7056,0.7931,0.5294,0.8,,0.7222,0.5
+R0a6906c6,P14,Q18,broad,v2,Fable 5.2,0.7241,1.0,0.6429,0.6667,,0.5,0.75
+R0a6906c6,P14,Q18,broad,v2,Astra,0.7069,0.7273,0.8571,0.6296,,1.0,0.5
+Rb7f6319f,P14,Q18,broad,v3,Fable 5.2,0.7414,1.0,0.6429,0.7037,,0.5,0.75
+Rb7f6319f,P14,Q18,broad,v3,Astra,0.7241,0.7273,0.8571,0.6667,,1.0,0.5
+R687a10cd,P15,Q17,broad,v2,Fable 5.2,0.44,0.2857,0.3684,0.6316,,0.6667,-0.5
+R687a10cd,P15,Q17,broad,v2,Astra,0.36,0.2857,0.4211,0.4211,,0.3333,-0.5
+Rc72ad095,P15,Q17,broad,v3,Fable 5.2,0.48,0.2857,0.4211,0.6316,,1.0,-0.5
+Rc72ad095,P15,Q17,broad,v3,Astra,0.4,0.2857,0.4211,0.4211,,1.0,-0.5
+Re7ebec36,P16,Q15,broad,v2,Fable 5.2,0.708,0.9,0.7171,0.575,,,0.0
+Re7ebec36,P16,Q15,broad,v2,Astra,0.728,1.0,0.6908,0.675,,,0.0
+Rc85aa52c,P16,Q15,broad,v3,Fable 5.2,0.712,0.9,0.7434,0.5,,,0.0
+Rc85aa52c,P16,Q15,broad,v3,Astra,0.748,0.9,0.7566,0.675,,,0.0
