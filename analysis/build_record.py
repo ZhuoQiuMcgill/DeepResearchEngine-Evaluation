@@ -8,8 +8,8 @@ RECORD.md is a consolidated record, written for programs and agents, not for rea
   A. normalized tables computed here from the raw grade files and the run tables (one formula,
      every round), and an index of each round's official results taken from its summary file;
   B. each round's own files, copied in whole (results, README, run table, pair table).
-Nothing in it is typed by hand except the short description of each round, the facts in
-section 2 that no file in this repository holds, and the wording of the index.
+The hand-written material consists of the round descriptions, the strategy history in
+analysis/ebd_evolution.md (section 1.1), the facts in section 2 and the wording of the index.
 
 Checks made on every build (the build fails if one does not hold):
   - every score computed here, in total and per rubric axis, equals the score in the round's own out/report_scores.csv;
@@ -439,6 +439,8 @@ def main():
     w("")
     for R in ROUNDS:
         w(f"- Round {R['n']}: {R['title']}")
+    w("")
+    md.extend(read_text("analysis/ebd_evolution.md").strip().splitlines())
     w("")
     w("## 2. Facts that no file in this repository holds")
     w("")
