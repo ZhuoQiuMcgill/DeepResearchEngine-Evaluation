@@ -1,0 +1,11 @@
+{
+  "branch": "r5-claude-code",
+  "tool": "Claude Code",
+  "coordinator_model": "Claude Fable 5.2 (claude-fable-5-2)",
+  "subagent_model": "Claude Fable 5.2 (claude-fable-5-2), as each of the 32 subagents reported",
+  "subagents_used": true,
+  "started_utc": "2026-12-12T19:50:23Z",
+  "finished_utc": "2026-12-12T20:24:35Z",
+  "regraded": [],
+  "notes": "One session. Each of the 32 pairs went to a new subagent with an empty context whose prompt held the full text of RULES.md, the pair id and the paths of the rubric, the two reports and the output file; up to 22 ran at a time. The coordinator was the session that prepared this round and knew which run produced which report; it graded nothing and changed no verdict. Validation passed on the first run with 0 errors; the warnings are verdicts on negative criteria and on absences that carry no quote. Things a reader should know: (1) for the two criteria that set a word count, the subagents measured length instead of judging it by reading (P12 criterion 12 and P29 criterion 1 with a word count, P08 criterion 1 with a tally while reading); every report was far from its threshold. (2) Many subagents wrote a one-line note in missing_elements for a negative criterion graded Not Satisfied instead of leaving the list empty. (3) Some criteria were read differently by the two subagents that graded the same rubric: Q20 #9 (studies linked through PubMed Central counted as a reputable medical organization's study in P11, not in P20), Q20 #6 (a garbled criterion: Not Satisfied in P11, Partially Satisfied in P20), Q12 #15 (\"every claim\" applied as a threshold in P13 and as every factual claim in P27), Q19 #11 (\"regions\" read as jurisdictions in P08 and as geographic regions in P29) and Q19 #26 (the OECD's own areas of influence in P08, any OECD standard discussed in P29). (4) In P01/P18 (Q14) and P12/P14 (Q22) one report of one pair is a single paragraph that declines the request; the subagents graded it against the rubric like any other report."
+}
