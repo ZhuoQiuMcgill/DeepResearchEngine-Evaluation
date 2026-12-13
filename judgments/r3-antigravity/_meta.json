@@ -1,0 +1,11 @@
+{
+  "branch": "r3-antigravity",
+  "tool": "Antigravity",
+  "coordinator_model": "Gemini 4 Neon (High)",
+  "subagent_model": "Gemini 4 Neon (High)",
+  "subagents_used": true,
+  "started_utc": "2026-12-12T01:19:00Z",
+  "finished_utc": "2026-12-12T01:41:13Z",
+  "regraded": [],
+  "notes": "All 12 pairs were graded by 12 fresh subagents (two parallel waves of 6) invoked with Model=inherit (same model as coordinator; subagents do not see the model setting string in their prompt and self-reported Gemini 3.1 Pro variants). Validation passed on the first run with 0 errors and 0 warnings."
+}
