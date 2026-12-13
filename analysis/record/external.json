@@ -1,0 +1,380 @@
+{
+ "fetched_utc": "2026-12-13T08:52:17Z",
+ "repository": "ZhuoQiuMcgill/DeepResearchEngine-Evaluation",
+ "pull_requests": [
+  {
+   "number": 1,
+   "title": "Grades: claude-code",
+   "state": "MERGED",
+   "head": "claude-code",
+   "base": "main",
+   "created_utc": "2026-11-21T17:56:51Z",
+   "merged_utc": "2026-12-13T08:27:33Z"
+  },
+  {
+   "number": 2,
+   "title": "Grades: claude-code-fable",
+   "state": "MERGED",
+   "head": "claude-code-fable",
+   "base": "main",
+   "created_utc": "2026-11-21T18:19:32Z",
+   "merged_utc": "2026-12-13T08:27:36Z"
+  },
+  {
+   "number": 3,
+   "title": "Grades: codex",
+   "state": "MERGED",
+   "head": "codex",
+   "base": "main",
+   "created_utc": "2026-11-21T19:13:33Z",
+   "merged_utc": "2026-12-13T08:27:40Z"
+  },
+  {
+   "number": 4,
+   "title": "Grades: antigravity",
+   "state": "MERGED",
+   "head": "antigravity",
+   "base": "main",
+   "created_utc": "2026-11-21T23:12:10Z",
+   "merged_utc": "2026-12-13T08:27:44Z"
+  },
+  {
+   "number": 5,
+   "title": "Grades: r2-codex",
+   "state": "MERGED",
+   "head": "r2-codex",
+   "base": "round2",
+   "created_utc": "2026-12-10T22:29:45Z",
+   "merged_utc": "2026-12-13T08:27:47Z"
+  },
+  {
+   "number": 6,
+   "title": "Grades: r2-antigravity",
+   "state": "MERGED",
+   "head": "r2-antigravity",
+   "base": "round2",
+   "created_utc": "2026-12-10T22:30:20Z",
+   "merged_utc": "2026-12-13T08:27:50Z"
+  },
+  {
+   "number": 7,
+   "title": "Grades: r2-claude-code",
+   "state": "MERGED",
+   "head": "r2-claude-code",
+   "base": "round2",
+   "created_utc": "2026-12-10T22:30:49Z",
+   "merged_utc": "2026-12-13T08:27:54Z"
+  },
+  {
+   "number": 8,
+   "title": "Grades: r3-codex",
+   "state": "MERGED",
+   "head": "r3-codex",
+   "base": "round3",
+   "created_utc": "2026-12-12T01:37:50Z",
+   "merged_utc": "2026-12-13T08:27:58Z"
+  },
+  {
+   "number": 9,
+   "title": "Grades: r3-claude-code",
+   "state": "MERGED",
+   "head": "r3-claude-code",
+   "base": "round3",
+   "created_utc": "2026-12-12T01:42:06Z",
+   "merged_utc": "2026-12-13T08:28:01Z"
+  },
+  {
+   "number": 10,
+   "title": "Grades: r3-antigravity",
+   "state": "MERGED",
+   "head": "r3-antigravity",
+   "base": "round3",
+   "created_utc": "2026-12-12T01:43:42Z",
+   "merged_utc": "2026-12-13T08:28:05Z"
+  },
+  {
+   "number": 11,
+   "title": "Grades: r4-codex",
+   "state": "MERGED",
+   "head": "r4-codex",
+   "base": "round4",
+   "created_utc": "2026-12-12T04:16:32Z",
+   "merged_utc": "2026-12-13T08:28:08Z"
+  },
+  {
+   "number": 12,
+   "title": "Grades: r4-claude-code",
+   "state": "MERGED",
+   "head": "r4-claude-code",
+   "base": "round4",
+   "created_utc": "2026-12-12T04:30:39Z",
+   "merged_utc": "2026-12-13T08:28:12Z"
+  },
+  {
+   "number": 13,
+   "title": "Grades: r4-antigravity",
+   "state": "MERGED",
+   "head": "r4-antigravity",
+   "base": "round4",
+   "created_utc": "2026-12-12T11:40:14Z",
+   "merged_utc": "2026-12-13T08:28:16Z"
+  },
+  {
+   "number": 14,
+   "title": "Grades: r5-claude-code",
+   "state": "MERGED",
+   "head": "r5-claude-code",
+   "base": "round5",
+   "created_utc": "2026-12-12T20:24:50Z",
+   "merged_utc": "2026-12-13T08:28:20Z"
+  },
+  {
+   "number": 15,
+   "title": "Grades: r5-codex",
+   "state": "MERGED",
+   "head": "r5-codex",
+   "base": "round5",
+   "created_utc": "2026-12-12T20:42:27Z",
+   "merged_utc": "2026-12-13T08:28:24Z"
+  },
+  {
+   "number": 16,
+   "title": "Grades: r5-antigravity (16 of 32 pairs, stopped)",
+   "state": "MERGED",
+   "head": "r5-antigravity",
+   "base": "round5",
+   "created_utc": "2026-12-12T21:12:18Z",
+   "merged_utc": "2026-12-13T08:28:27Z"
+  },
+  {
+   "number": 17,
+   "title": "Grades: r6-claude-code",
+   "state": "MERGED",
+   "head": "r6-claude-code",
+   "base": "round6",
+   "created_utc": "2026-12-12T23:19:56Z",
+   "merged_utc": "2026-12-13T08:28:31Z"
+  },
+  {
+   "number": 18,
+   "title": "Grades: r6-codex",
+   "state": "MERGED",
+   "head": "r6-codex",
+   "base": "round6",
+   "created_utc": "2026-12-12T23:22:38Z",
+   "merged_utc": "2026-12-13T08:28:35Z"
+  },
+  {
+   "number": 19,
+   "title": "Grades: r7-codex",
+   "state": "MERGED",
+   "head": "r7-codex",
+   "base": "round7",
+   "created_utc": "2026-12-13T01:00:06Z",
+   "merged_utc": "2026-12-13T08:28:38Z"
+  },
+  {
+   "number": 20,
+   "title": "Grades: r7-claude-code",
+   "state": "MERGED",
+   "head": "r7-claude-code",
+   "base": "round7",
+   "created_utc": "2026-12-13T01:04:01Z",
+   "merged_utc": "2026-12-13T08:28:42Z"
+  },
+  {
+   "number": 21,
+   "title": "Grades: r8-claude-code",
+   "state": "MERGED",
+   "head": "r8-claude-code",
+   "base": "round8",
+   "created_utc": "2026-12-13T02:47:23Z",
+   "merged_utc": "2026-12-13T08:28:45Z"
+  },
+  {
+   "number": 22,
+   "title": "Grades: r8-codex",
+   "state": "MERGED",
+   "head": "r8-codex",
+   "base": "round8",
+   "created_utc": "2026-12-13T02:55:00Z",
+   "merged_utc": "2026-12-13T08:28:49Z"
+  },
+  {
+   "number": 23,
+   "title": "Grades: r9-claude-code",
+   "state": "MERGED",
+   "head": "r9-claude-code",
+   "base": "round9",
+   "created_utc": "2026-12-13T05:21:10Z",
+   "merged_utc": "2026-12-13T08:28:52Z"
+  },
+  {
+   "number": 24,
+   "title": "Grades: r9-codex",
+   "state": "MERGED",
+   "head": "r9-codex",
+   "base": "round9",
+   "created_utc": "2026-12-13T05:21:37Z",
+   "merged_utc": "2026-12-13T08:28:56Z"
+  },
+  {
+   "number": 25,
+   "title": "Grades: r10-claude-code",
+   "state": "MERGED",
+   "head": "r10-claude-code",
+   "base": "round10",
+   "created_utc": "2026-12-13T06:39:01Z",
+   "merged_utc": "2026-12-13T08:29:00Z"
+  },
+  {
+   "number": 26,
+   "title": "Grades: r10-codex",
+   "state": "MERGED",
+   "head": "r10-codex",
+   "base": "round10",
+   "created_utc": "2026-12-13T06:41:53Z",
+   "merged_utc": "2026-12-13T08:29:03Z"
+  },
+  {
+   "number": 27,
+   "title": "Grades: r11-claude-code",
+   "state": "MERGED",
+   "head": "r11-claude-code",
+   "base": "round11",
+   "created_utc": "2026-12-13T07:49:45Z",
+   "merged_utc": "2026-12-13T08:29:06Z"
+  },
+  {
+   "number": 28,
+   "title": "Grades: r11-codex",
+   "state": "MERGED",
+   "head": "r11-codex",
+   "base": "round11",
+   "created_utc": "2026-12-13T07:58:13Z",
+   "merged_utc": "2026-12-13T08:29:10Z"
+  }
+ ],
+ "branches": [
+  {
+   "branch": "main",
+   "head": "07c9db8",
+   "commits": 44,
+   "package_commit": "62623ee",
+   "grade_folders_at_head": 28,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 18
+  },
+  {
+   "branch": "round2",
+   "head": "aff2ee6",
+   "commits": 7,
+   "package_commit": "46316f9",
+   "grade_folders_at_head": 3,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 3
+  },
+  {
+   "branch": "round3",
+   "head": "e4bae36",
+   "commits": 7,
+   "package_commit": "84dcd02",
+   "grade_folders_at_head": 3,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 12
+  },
+  {
+   "branch": "round4",
+   "head": "fd253f1",
+   "commits": 9,
+   "package_commit": "ca907b9",
+   "grade_folders_at_head": 3,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 30
+  },
+  {
+   "branch": "round5",
+   "head": "f0c8e42",
+   "commits": 7,
+   "package_commit": "86ab181",
+   "grade_folders_at_head": 3,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 32
+  },
+  {
+   "branch": "round6",
+   "head": "74cb955",
+   "commits": 5,
+   "package_commit": "e8745dd",
+   "grade_folders_at_head": 2,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 16
+  },
+  {
+   "branch": "round7",
+   "head": "735d985",
+   "commits": 5,
+   "package_commit": "abc9e93",
+   "grade_folders_at_head": 2,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 16
+  },
+  {
+   "branch": "round8",
+   "head": "9faaf8e",
+   "commits": 5,
+   "package_commit": "1d2f450",
+   "grade_folders_at_head": 2,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 32
+  },
+  {
+   "branch": "round9",
+   "head": "eff05f6",
+   "commits": 6,
+   "package_commit": "6d4e138",
+   "grade_folders_at_head": 2,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 32
+  },
+  {
+   "branch": "round10",
+   "head": "c4bbd8f",
+   "commits": 5,
+   "package_commit": "f21c698",
+   "grade_folders_at_head": 2,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 16
+  },
+  {
+   "branch": "round11",
+   "head": "a856154",
+   "commits": 5,
+   "package_commit": "8975266",
+   "grade_folders_at_head": 2,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 16
+  },
+  {
+   "branch": "analysis",
+   "head": "07c9db8",
+   "commits": 44,
+   "package_commit": "",
+   "grade_folders_at_head": 28,
+   "rules_sha256": "14534a893c1a8fa59bbcf37b38ebc100a30c65681594af82c77f0307b6ace2fa",
+   "validator_sha256": "e0f40855f81bf6c52d695157283489251ed46a0129dfcbb4a2c80edb82d4de2c",
+   "pairs": 18
+  }
+ ]
+}
