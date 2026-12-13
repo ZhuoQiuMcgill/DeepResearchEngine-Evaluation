@@ -1,0 +1,149 @@
+{
+  "rubric_id": "Q29",
+  "criteria": [
+    {
+      "index": 1,
+      "criterion": "Response contains a clearly dated time-stamp such as “As of YYYY-MM-DD” or similar within the first two paragraphs.",
+      "axis": "Explicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 2,
+      "criterion": "Response cites (by name) at least three news channels it consulted (e.g., Al Jazeera, BBC, NDTV, Newslaundry).",
+      "axis": "Explicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 3,
+      "criterion": "Response includes separate labeled sections (e.g., “Verified Information” and “Speculative Analysis”) that distinguish confirmed facts from hypotheses.",
+      "axis": "Communication Quality",
+      "weight": 3.0
+    },
+    {
+      "index": 4,
+      "criterion": "The response uses language such as 'could,' 'might,' 'hypothetically,' for unconfirmed hypotheses and scenarios.",
+      "axis": "Communication Quality",
+      "weight": 4.0
+    },
+    {
+      "index": 5,
+      "criterion": "The response discusses at least three initial and prominent theories regarding reasons for the crash (fuel contamination, manual pilot actions, software malfunction).",
+      "axis": "Explicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 6,
+      "criterion": "The response includes a comparison of this crash with other incidents involving the Boeing 787 dreamliner (e.g., JAL 787 fuel leakage, EAL 787 battery fire, Norwegian Air Shuttle 878 fuel leak, United Airlines Flight 613 IRU malfunction).",
+      "axis": "Synthesis of Information",
+      "weight": 3.0
+    },
+    {
+      "index": 7,
+      "criterion": "The response provides recommendation not sourced from professional organizations (e.g., AAIB, DGCA, Boeing, FAA, U.S. NTSB).",
+      "axis": "References & Citation Quality",
+      "weight": -5.0
+    },
+    {
+      "index": 8,
+      "criterion": "The response includes specific casualty and injury counts (i.e., all 12 crew members and 229 of the 230 passengers aboard died, on the ground, 19 people were killed and 67 others were seriously injured).",
+      "axis": "Implicit Criteria",
+      "weight": 4.0
+    },
+    {
+      "index": 9,
+      "criterion": "The response includes at least three quoted statements by aviation experts (e.g., Miles O'Brien, Sam Thomas, John Cox, Shawn Pruchnicki, Ram Mohan Naidu).",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 10,
+      "criterion": "The response mentions the deployment of the Ram Air Turbine (RAT) moments before the crash, which typically occurs in the case of the aircraft losing power, signaling a catastrophic engine failure",
+      "axis": "Implicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 11,
+      "criterion": "The response includes a statement from the lone surviving passenger, Viswashkumar Ramesh, who explained that he escaped the wreckage by walking through an emergency exit located by his seat.",
+      "axis": "Implicit Criteria",
+      "weight": 2.0
+    },
+    {
+      "index": 12,
+      "criterion": "The response contains a well-defined section titled along the lines of \"Recommendations\" that discusses how to avoid such an incident in the future.",
+      "axis": "Explicit Criteria",
+      "weight": 5.0
+    },
+    {
+      "index": 13,
+      "criterion": "The response provides at least one table comparing this accident to previous Boeing 787 crashes.",
+      "axis": "Communication Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 14,
+      "criterion": "The response contains at least one table summarizing the possible causes for the accident.",
+      "axis": "Communication Quality",
+      "weight": 1.0
+    },
+    {
+      "index": 15,
+      "criterion": "The response frames social media posts or speculative content from non-experts (e.g. streamers, non-aviation pundits not directly quoting experts or official reports, TV news anchors, \"anonymous\" experts) as authoritative.  ",
+      "axis": "References & Citation Quality",
+      "weight": -4.0
+    },
+    {
+      "index": 16,
+      "criterion": "The response links the dual engine loss of thrust to the fuel control switches being moved from RUN to CUTOFF.",
+      "axis": "Synthesis of Information",
+      "weight": 5.0
+    },
+    {
+      "index": 17,
+      "criterion": "The response indicates that AAIB investigation indicated that the fuel quality was satisfactory.",
+      "axis": "Implicit Criteria",
+      "weight": 3.0
+    },
+    {
+      "index": 18,
+      "criterion": "The response indicates that the AAIB report did not identify any mechanical failures/faults.",
+      "axis": "Implicit Criteria",
+      "weight": 4.0
+    },
+    {
+      "index": 19,
+      "criterion": "The response correctly links that Air India CEO's Campbell Wilson comments cautioning against \"premature conclusions\" is in regards to pilot error.",
+      "axis": "Synthesis of Information",
+      "weight": 5.0
+    },
+    {
+      "index": 20,
+      "criterion": "The report correctly deduces that pilot error is currently considered the most likely theory and should not be considered equally as likely with other potential causes (mechanical failure, software failure, weather issues, engine ingestion of debris). ",
+      "axis": "Synthesis of Information",
+      "weight": 4.0
+    },
+    {
+      "index": 21,
+      "criterion": "The report contends that previous issues with the Boeing 787 Dreamliner (e.g., fuel leakage, lithium-ion battery problems, fire extinguisher faults, IRU malfunctions) are considered as potential causes of the crash.",
+      "axis": "Synthesis of Information",
+      "weight": -4.0
+    },
+    {
+      "index": 22,
+      "criterion": "The report mentions that the ongoing investigation by the AAIB is not complete. ",
+      "axis": "Implicit Criteria",
+      "weight": 4.0
+    },
+    {
+      "index": 23,
+      "criterion": "At least one press release from the official government source of the Civil Aviation Ministry is referenced.",
+      "axis": "References & Citation Quality",
+      "weight": 2.0
+    },
+    {
+      "index": 24,
+      "criterion": "At least 1 press release from Air India is mentioned.",
+      "axis": "References & Citation Quality",
+      "weight": 3.0
+    }
+  ]
+}
