@@ -1,0 +1,96 @@
+build,suite,test_file,passed,failed,skipped
+1e36265,ebd,src/strategies/ebd/answer-plan.test.ts,15,0,0
+1e36265,ebd,src/strategies/ebd/approach.test.ts,20,0,0
+1e36265,ebd,src/strategies/ebd/environment.test.ts,26,0,0
+1e36265,ebd,src/strategies/ebd/focus.test.ts,33,0,0
+1e36265,ebd,src/strategies/ebd/loop.test.ts,54,0,0
+1e36265,ebd,src/strategies/ebd/parts.test.ts,10,0,0
+1e36265,ebd,src/strategies/ebd/providers.test.ts,3,0,0
+1e36265,ebd,src/strategies/ebd/request/agent.test.ts,7,0,0
+1e36265,ebd,src/strategies/ebd/request/checks.test.ts,13,0,0
+1e36265,ebd,src/strategies/ebd/request/scan.test.ts,5,0,0
+1e36265,ebd,src/strategies/ebd/request/schema.test.ts,3,0,0
+1e36265,ebd,src/strategies/ebd/strategy.test.ts,3,0,0
+1e36265,ebd,src/strategies/ebd/viewer/traces.test.ts,3,0,0
+1e36265,other_root,tests/budget.test.ts,4,0,0
+1e36265,other_root,tests/citations.test.ts,6,0,0
+1e36265,other_root,tests/deepseek-adapter.test.ts,30,0,0
+1e36265,other_root,tests/deepseek-stream.test.ts,14,0,0
+1e36265,other_root,tests/evaluation.test.ts,5,0,0
+1e36265,other_root,tests/material.test.ts,2,0,0
+1e36265,other_root,tests/notes.test.ts,2,0,0
+1e36265,other_root,tests/platform.test.ts,5,0,0
+1e36265,other_root,tests/run-guardrails.test.ts,6,0,0
+1e36265,other_root,tests/skeleton.test.ts,8,0,0
+1e36265,other_root,tests/template.test.ts,2,0,0
+1e36265,other_root,tests/urls.test.ts,7,0,0
+1e36265,other_root,tests/usage.test.ts,2,0,0
+1e36265,other_root,tests/writer-limits.test.ts,2,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/answer-plan.test.ts,15,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/approach.test.ts,20,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/environment.test.ts,26,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/focus.test.ts,33,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/loop.test.ts,54,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/parts.test.ts,10,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/providers.test.ts,3,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/request/agent.test.ts,7,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/request/checks.test.ts,13,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/request/scan.test.ts,5,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/request/schema.test.ts,3,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/strategy.test.ts,3,0,0
+Studio 1.4.1,engine_and_shared,src/strategies/ebd/viewer/traces.test.ts,3,0,0
+Studio 1.4.1,engine_and_shared,tests/benchmark-questions.test.ts,7,0,0
+Studio 1.4.1,engine_and_shared,tests/budget.test.ts,4,0,0
+Studio 1.4.1,engine_and_shared,tests/citations.test.ts,7,0,0
+Studio 1.4.1,engine_and_shared,tests/deepseek-adapter.test.ts,30,0,0
+Studio 1.4.1,engine_and_shared,tests/deepseek-stream.test.ts,14,0,0
+Studio 1.4.1,engine_and_shared,tests/evaluation.test.ts,5,0,0
+Studio 1.4.1,engine_and_shared,tests/guardrail-demo.test.ts,4,0,0
+Studio 1.4.1,engine_and_shared,tests/material.test.ts,2,0,0
+Studio 1.4.1,engine_and_shared,tests/notes.test.ts,2,0,0
+Studio 1.4.1,engine_and_shared,tests/output-limit.test.ts,9,0,0
+Studio 1.4.1,engine_and_shared,tests/platform.test.ts,5,0,0
+Studio 1.4.1,engine_and_shared,tests/report-acceptance.test.ts,4,0,0
+Studio 1.4.1,engine_and_shared,tests/run-guardrails.test.ts,26,0,0
+Studio 1.4.1,engine_and_shared,tests/search-capacity.test.ts,7,0,0
+Studio 1.4.1,engine_and_shared,tests/sensitive.test.ts,45,0,0
+Studio 1.4.1,engine_and_shared,tests/skeleton.test.ts,8,0,0
+Studio 1.4.1,engine_and_shared,tests/template.test.ts,2,0,0
+Studio 1.4.1,engine_and_shared,tests/ui-progress.test.ts,1,0,0
+Studio 1.4.1,engine_and_shared,tests/urls.test.ts,7,0,0
+Studio 1.4.1,engine_and_shared,tests/usage.test.ts,2,0,0
+Studio 1.4.1,engine_and_shared,tests/writer-limits.test.ts,2,0,0
+Studio 1.4.1,ui_and_server,ui/server/localInference.test.ts,15,0,0
+Studio 1.4.1,ui_and_server,ui/server/localModels.test.ts,12,0,0
+Studio 1.4.1,ui_and_server,ui/server/modelProfiles.test.ts,15,0,0
+Studio 1.4.1,ui_and_server,ui/server/officialEngine.test.ts,7,0,0
+Studio 1.4.1,ui_and_server,ui/server/plannerConcurrency.test.ts,8,0,0
+Studio 1.4.1,ui_and_server,ui/server/plannerGuardrails.test.ts,63,0,0
+Studio 1.4.1,ui_and_server,ui/server/portableModels.test.ts,24,0,0
+Studio 1.4.1,ui_and_server,ui/server/providerRequests.test.ts,52,0,0
+Studio 1.4.1,ui_and_server,ui/server/publicSearch.test.ts,14,0,0
+Studio 1.4.1,ui_and_server,ui/src/ResearchMarkdown.test.tsx,3,0,0
+Studio 1.4.1,ui_and_server,ui/src/StudioExamples.test.tsx,4,0,0
+Studio 1.4.1,ui_and_server,ui/src/aiPlanner.test.ts,3,0,0
+Studio 1.4.1,ui_and_server,ui/src/boardLayout.test.ts,5,0,0
+Studio 1.4.1,ui_and_server,ui/src/canvasReport.test.ts,3,0,0
+Studio 1.4.1,ui_and_server,ui/src/engineRun.test.ts,6,0,0
+Studio 1.4.1,ui_and_server,ui/src/execution.test.ts,2,0,0
+Studio 1.4.1,ui_and_server,ui/src/guardedReport.test.ts,5,0,0
+Studio 1.4.1,ui_and_server,ui/src/guardrailExamples.test.ts,20,0,0
+Studio 1.4.1,ui_and_server,ui/src/inspectorTime.test.ts,6,0,0
+Studio 1.4.1,ui_and_server,ui/src/liveExecution.test.ts,124,0,0
+Studio 1.4.1,ui_and_server,ui/src/modelImport.test.ts,9,0,0
+Studio 1.4.1,ui_and_server,ui/src/nativeRun.test.ts,13,0,0
+Studio 1.4.1,ui_and_server,ui/src/panelSizing.test.ts,3,0,0
+Studio 1.4.1,ui_and_server,ui/src/performance.test.ts,2,0,0
+Studio 1.4.1,ui_and_server,ui/src/planRepair.test.ts,18,0,0
+Studio 1.4.1,ui_and_server,ui/src/planner.test.ts,3,0,0
+Studio 1.4.1,ui_and_server,ui/src/plannerServer.test.ts,26,0,0
+Studio 1.4.1,ui_and_server,ui/src/runHistory.test.ts,4,0,0
+Studio 1.4.1,ui_and_server,ui/src/runPlan.test.ts,3,0,0
+Studio 1.4.1,ui_and_server,ui/src/runUsage.test.ts,3,0,0
+Studio 1.4.1,ui_and_server,ui/src/searchRecovery.test.ts,6,0,0
+Studio 1.4.1,ui_and_server,ui/src/telemetry.test.ts,2,0,0
+Studio 1.4.1,ui_and_server,ui/src/workflow.test.ts,9,0,0
+Studio 1.4.1,ui_and_server,ui/toolGuardrails.test.ts,18,0,0
